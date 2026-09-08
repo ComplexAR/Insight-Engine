@@ -19,7 +19,20 @@ conformance/results/runs/<run-id>/
     capture/                 the engine's deliverables, verbatim
 ```
 
-Run ids read `<date>-<slug>-insight-engine-<version>`. Eight runs, against 1.0.1 through 1.1.3.
+Where one directory holds runs against more than one build, a `run-<version>/` directory comes between
+that directory and each run's `capture/`.
+
+Run ids read `<date>-<slug>-insight-engine-<version>`. Nineteen directories, counted on 2026-09-08.
+Sixteen hold runs, against 1.0.1 through 1.3.1. One of the sixteen,
+`2026-09-06-B12r4-placement-and-fidelity-insight-engine-1.3.0-then-1.3.1`, holds two runs, one against
+each of two builds, so the sixteen directories hold seventeen runs. The other three each hold a record
+stating that the version shipped with no run of its own.
+
+The five directories dated 2026-09-04 and later hold captures and nothing else: no `10-VERDICT.md` is
+written for any of the five, and no checker output is published for them. Their scores exist and are
+held privately with the battery in the Portable Edition, on the terms the next section states for
+every run's score. So a reader of this repository has those five runs' captures and no statement here
+of what they found.
 
 ## What is not here, and why
 

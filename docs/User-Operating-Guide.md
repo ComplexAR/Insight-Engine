@@ -2,6 +2,8 @@
 
 **`v1.0.0`** · A tool for investigating high-stakes, complex, contested, and wicked problems — the kind where the important things are easy to miss, the evidence is mixed or interested, and the deciding questions are value judgements. The engine surfaces the hidden contributors, conditions, and causal structure beneath a situation — sources of success and adaptation as well as failure — verifies every load-bearing claim against current sources, and routes what cannot be verified to your judgement. It offers understanding and a defensible next step, not control or prediction: wicked problems are navigated, not solved. **The large language model provides the insight; the engine makes it verified, defensible, and audience-ready.**
 
+*The `v1.0.0` above and the same number in the closing line are the version number of this guide, not of the plugin; do not change them when the plugin's version changes.*
+
 > This is the Markdown edition, for reading on GitHub. The original styled version (with the rich diagrams) is in [`originals/`](originals/) and on the [project site](https://complexar.github.io/Insight-Engine/).
 
 ## 1. What it's for (and when not)

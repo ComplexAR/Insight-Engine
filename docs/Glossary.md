@@ -8,7 +8,7 @@ date: "27 August 2026"
 
 *Companion to the [User Operating Guide](User-Operating-Guide.md) and the [Architecture](Architecture.md) document.*
 
-**Corpus version described:** compiled against insight-engine **v1.0.0** and **not re-reviewed since**; the plugin is at **1.3.1** as at 2026-09-01. The identifier scheme is unchanged since v0.1.22. Entries carrying a version claim should be read with that gap in mind; the Archetype entry was corrected on 2026-09-01 and is current. The identifier scheme in Section 4 is the shipped scheme, fixed by the specification in `skills/analyse/SKILL.md`.
+**Corpus version described:** compiled against insight-engine **v1.0.0** and **not re-reviewed since**; the plugin is at **1.4.0** as at 2026-09-07. The identifier scheme is unchanged since v0.1.22. Entries carrying a version claim should be read with that gap in mind; the Archetype entry was corrected on 2026-09-01 and is current. The identifier scheme in Section 4 is the shipped scheme, fixed by the specification in `skills/analyse/SKILL.md`.
 
 **Provenance:** compiled 24 August 2026 by Fable 5 (`claude-fable-5`) against v0.1.21, when the identifier scheme was designed and unshipped; revised on first publication, 27 August 2026, to describe the scheme as shipped. The stems were fixed on 25 August 2026, five of them differing from those first proposed.
 
