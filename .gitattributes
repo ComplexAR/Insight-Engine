@@ -1,2 +1,11 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# Markdown files are stored and checked out with LF line endings, so that a sha256
+# recorded for a frozen protocol still matches the file after a checkout on any platform.
+# Added 2026-09-09, to match Insight-Engine-Portable. Without it, `* text=auto` above
+# writes Markdown as CRLF on a Windows checkout, while the Portable repository writes the
+# same files as LF, and conformance/check_evidence_parity.py compares the two copies byte
+# for byte. Nothing already committed changes: git stores Markdown with LF under either
+# rule, and this line pins only what a checkout writes to disk.
+*.md text eol=lf
