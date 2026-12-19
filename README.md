@@ -6,9 +6,10 @@ A light plugin for investigating high-stakes, complex, contested, and wicked pro
 
 Built one controlled test at a time, keeping only what beats a strong plain pass. Every load-bearing claim is graded `[V]` (independently corroborated) or `[U]` (not independently verified — uncorroborated, resting only on an interested party, awaiting a named document, inheriting an unverified premise, or a judgement the engine never grades higher by design), with strength tiers `[V1]`/`[V2]`/`[V3]`; once a grade is set it is never changed downstream — only re-expressed.
 
-## The five commands
+## The six commands
 
-- **`/analyse`** — the main workflow: a fail-safe proportionality triage → a fixed "provocation page" pass → source-tiered web verification with a disconfirmation search → a **conditional systems-investigation pass** for feedback-driven problems (a graded causal map of loops, tipping *conditions*, and leverage — investigate, don't predict) → deep-core routing → grade-lock + an assumption-resilience check → a **forced judgement gate** you clear → a five-part decision brief → an **opt-in offer of independent adjudication** for the highest-stakes results (never automatic; never flips the call) → offers to render and track.
+- **`/analyse`** — the main workflow: a fail-safe proportionality triage → an **offer of merged passes**, carried out only if you accept (two instances each carry out the steps from the provocation-page pass to deep-core routing, neither instance is given the other's output, and the two outputs are merged before the judgement gate; where subagents cannot be started, one instance carries out both) → a fixed "provocation page" pass → source-tiered web verification with a disconfirmation search → a **conditional systems-investigation pass** for feedback-driven problems (a graded causal map of loops, tipping *conditions*, and leverage — investigate, don't predict) → deep-core routing → grade-lock + an assumption-resilience check → a **forced judgement gate** you clear → a five-part decision brief → an **opt-in offer of independent adjudication** for the highest-stakes results (never automatic; never flips the call) → offers to render and track.
+- **`/merge`** — an opt-in option inside `/analyse` (Step 2a): two instances each carry out one pass of the analysis steps without being given the other's output, and their outputs are merged and grade-locked once before the judgement gate, so the gate questions are put once. In a test on ten public cases, where the judges were not told which analyses were merged, merges of two finished analyses contained more material and correct findings than either single analysis in every case. In that test the analyses were merged after each was finished, so the order used here, with the merge before the gate, has not been tested. This option is therefore an exception to the rule stated above of keeping only what a controlled test has shown to work. The cost of a merged analysis in this order has not been measured.
 - **`/verify`** — fact-check the load-bearing claims of an analysis against current sources; catch confidently-wrong facts; route what can't be verified online to the right place.
 - **`/render`** — re-voice a finished analysis for a specific reader (board, counsel, regulator, family, adversary, or any named standpoint) without changing a claim or a grade.
 - **`/track`** — keep an investigation live across sessions as new facts arrive.
@@ -31,12 +32,12 @@ It does not convene real stakeholders (simulated perspectives are labelled as su
 ### Claude Cowork (desktop app) — install from file
 The desktop app installs plugins from a file rather than from a GitHub marketplace:
 
-1. Download **`dist/insight-engine-1.4.0.plugin`** from this repo (or from the latest [Release](../../releases)).
+1. Download **`dist/insight-engine-1.5.0.plugin`** from this repo (or from the latest [Release](../../releases)).
 2. In Cowork, open **Customize → Skills → Upload from file** and choose the `.plugin`.
 
 ## Version
 
-**1.4.0.** For how releases are cut, see [PUBLISHING.md](PUBLISHING.md). Every term, symbol and identifier series is defined in the [Glossary](docs/Glossary.md).
+**1.5.0.** For how releases are cut, see [PUBLISHING.md](PUBLISHING.md). Every term, symbol and identifier series is defined in the [Glossary](docs/Glossary.md).
 
 ## License
 
