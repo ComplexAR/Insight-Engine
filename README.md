@@ -32,12 +32,12 @@ It does not convene real stakeholders (simulated perspectives are labelled as su
 ### Claude Cowork (desktop app) — install from file
 The desktop app installs plugins from a file rather than from a GitHub marketplace:
 
-1. Download **`dist/insight-engine-1.5.0.plugin`** from this repo (or from the latest [Release](../../releases)).
+1. Download **`dist/insight-engine-1.5.1.plugin`** from this repo (or from the latest [Release](../../releases)).
 2. In Cowork, open **Customize → Skills → Upload from file** and choose the `.plugin`.
 
 ## Version
 
-**1.5.0.** For how releases are cut, see [PUBLISHING.md](PUBLISHING.md). Every term, symbol and identifier series is defined in the [Glossary](docs/Glossary.md).
+**1.5.1.** For how releases are cut, see [PUBLISHING.md](PUBLISHING.md). Every term, symbol and identifier series is defined in the [Glossary](docs/Glossary.md).
 
 ## License
 

@@ -1,20 +1,20 @@
 ---
 name: merge
-description: Insight Engine merged passes (Step 2a) — an opt-in option inside a full analyse run. Two instances each carry out one pass of Steps 3 to 6 of the analyse skill, and neither instance is given the other's output; the instance that started them then merges the two outputs and carries out Step 7 (grade-lock and resilience check) once on the merged set before the Step 8 gate. Use when the operator accepts the offer of merged passes made at Step 2a of the analyse skill, or when the operator asks for a merged, double or two-pass analysis.
+description: Insight Engine merged passes (Step 2a) — an opt-in option inside a full analyse run. Two instances each carry out one pass of Steps 3 to 6 of the analyse skill, and neither instance is given the other's output (where subagents cannot be started, the instance running analyse carries out both passes, one after the other); the instance running analyse then merges the two outputs and carries out Step 7 (grade-lock and resilience check) once on the merged set before the Step 8 gate. Use when the operator accepts the offer of merged passes made at Step 2a of the analyse skill, or when the operator asks for a merged, double or two-pass analysis.
 ---
 
 # Insight Engine — merge (Step 2a)
 
-In this skill, a pass is one instance's work on Steps 3 to 6 of the analyse skill. An analysis is the whole of Steps 1 to 9.
+In this skill, a pass is one run through Steps 3 to 6 of the analyse skill, made by one instance. Two instances carry out the two passes; where subagents cannot be started, one instance carries out both passes, one after the other (section C). An analysis is the whole of Steps 1 to 9.
 
 ## A. The evidence, and its limits
 
-In a test on ten public cases (December 2026), two instances each wrote a complete analysis of the same case, and a third instance merged the two finished analyses into one. Each pair was merged twice. For each case, a judge received the two single analyses and the two merged analyses under letters, without being told which was which, and counted the findings in each that were material and correct. Over the ten cases, the 20 merged analyses contained a mean of 7.65 more such findings than the 20 single analyses. In all ten cases, each merged analysis contained more such findings than each of the two single analyses.
+In a test on ten public cases (December 2026), an instance that had written neither single analysis merged each case's two complete single analyses into one. The two single analyses of each case had been written by two different instances, in an earlier ten-case test and not in this one. Each pair was merged twice. For each case, a judge received the two single analyses and the two merged analyses under letters, without being told which was which, and counted the findings in each that were material and correct. Over the ten cases, the 20 merged analyses contained a mean of 7.65 more such findings than the 20 single analyses. In all ten cases, each merged analysis contained more such findings than each of the two single analyses.
 
 This skill differs from the test in four ways, and none of them has been tested:
 - the merge is carried out before the gate, so that the operator is asked the gate questions once; in the test, each analysis was finished, with its gate questions deferred, before the merge;
-- each instance stops after Step 6; in the test, each instance wrote a complete analysis;
-- the instance that started the passes carries out the merge, and that instance has carried out Steps 1 and 2; in the test, a third instance merged;
+- each instance stops after Step 6; in the test, each single analysis was a complete analysis;
+- the instance that started the passes carries out the merge, and that instance has carried out Steps 1 and 2; in the test, an instance that had written neither single analysis merged;
 - where subagents cannot be started, one instance carries out both passes.
 
 A merged analysis made under this skill may therefore contain fewer or more additional findings than the test measured.
