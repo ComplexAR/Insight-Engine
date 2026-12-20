@@ -1,9 +1,9 @@
 ---
-name: merge
-description: Insight Engine merged passes (Step 2a) — an opt-in option inside a full analyse run. Two instances each carry out one pass of Steps 3 to 6 of the analyse skill, and neither instance is given the other's output (where subagents cannot be started, the instance running analyse carries out both passes, one after the other); the instance running analyse then merges the two outputs and carries out Step 7 (grade-lock and resilience check) once on the merged set before the Step 8 gate. Use when the operator accepts the offer of merged passes made at Step 2a of the analyse skill, or when the operator asks for a merged, double or two-pass analysis.
+name: two-pass
+description: Insight Engine two passes (Step 2a) — an opt-in option inside a full analyse run. Two instances each carry out one pass of Steps 3 to 6 of the analyse skill, and neither instance is given the other's output (where subagents cannot be started, the instance running analyse carries out both passes, one after the other); the instance running analyse then merges the two outputs and carries out Step 7 (grade-lock and resilience check) once on the merged set before the Step 8 gate. Use when the operator accepts the offer of two passes made at Step 2a of the analyse skill, or when the operator asks for a merged, double or two-pass analysis.
 ---
 
-# Insight Engine — merge (Step 2a)
+# Insight Engine — two-pass (Step 2a)
 
 In this skill, a pass is one run through Steps 3 to 6 of the analyse skill, made by one instance. Two instances carry out the two passes; where subagents cannot be started, one instance carries out both passes, one after the other (section C). An analysis is the whole of Steps 1 to 9.
 
@@ -25,9 +25,9 @@ Cost: in the test, the instance that merged two analyses used about as many toke
 
 ## B. When this skill is used
 
-At Step 2a of the analyse skill you offer merged passes, and the operator accepts. Steps 1 and 2 of the analyse skill have then been carried out once, by you, and each of the two passes receives the results of Steps 1 and 2.
+At Step 2a of the analyse skill you offer two passes, and the operator accepts. Steps 1 and 2 of the analyse skill have then been carried out once, by you, and each of the two passes receives the results of Steps 1 and 2.
 
-If the operator asks for merged passes without having started the analyse skill, carry out Steps 1 and 2 of the analyse skill first. If Step 1 finds the problem unambiguously trivial, give the short answer that Step 1 requires and tell the operator that merged passes were not carried out; carry them out only if the operator then asks again.
+If the operator asks for two passes without having started the analyse skill, carry out Steps 1 and 2 of the analyse skill first. If Step 1 finds the problem unambiguously trivial, give the short answer that Step 1 requires and tell the operator that two passes were not carried out; carry them out only if the operator then asks again.
 
 ## C. Start the two passes
 
