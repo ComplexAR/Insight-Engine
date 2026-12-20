@@ -386,15 +386,15 @@ note(s,"So how is that second pass actually invoked? As a subagent — a separat
 s=slide()
 label(s,"STEP 10 · ADJUDICATION · WHERE IT HELPS"); headline(s,"Spend the frontier model where judgment decides.")
 card(s,0.70,1.95,7.35,3.35,fill=GTINT,border=GREEN)
-tb(s,1.0,2.2,6.8,0.5,"Sharpens the contested judgments",18,GREEN,bold=True)
+tb(s,1.0,2.2,6.8,0.5,"The second pass checks the contested judgments",18,GREEN,bold=True)
 tb(s,1.0,2.9,6.8,2.3,[("• load-bearing claims graded weak or uncorroborated",16,False,INK),
     ("• the disconfirmation verdicts",16,False,INK),("• any allocation of blame — where legal cases turn",16,False,INK),
     ("• the value questions at the gate",16,False,INK),("• which loop dominates, in a systems map",16,False,INK)],16,INK,sp=5)
 card(s,8.30,1.95,4.33,3.35,fill=CARD)
 tb(s,8.60,2.2,3.75,0.5,"Adds little on",18,BODY,bold=True)
 tb(s,8.60,2.9,3.75,2.0,"the [V1] facts already confirmed against a primary source — those are settled.",17,BODY)
-banner(s,["It reliably sharpens the contested judgments — safely, without reversing a sound call.","Rank its objections to the few that change the decision."],y=5.50,h=1.30)
-note(s,"That second pass doesn't redo the whole analysis — it goes where judgment, not fact, decides the answer: the claims graded weak or uncorroborated, the disconfirmation verdicts, any allocation of blame, the value questions at the gate, which loop dominates. There it reliably sharpens — catching where a dominance claim isn't yet established, where an exonerating metric is itself confounded, where an argument contradicts itself — and it does so without reversing a sound call. One caveat from testing: it is verbose, so rank its objections and surface only the few that would actually change the decision.")
+banner(s,["The second pass is meant to make the analysis of the contested judgments more rigorous and easier to defend, and it is instructed never to change the call.","Rank its objections to the few that change the decision."],y=5.50,h=1.30)
+note(s,"That second pass doesn't redo the whole analysis — it goes where judgment, not fact, decides the answer: the claims graded weak or uncorroborated, the disconfirmation verdicts, any allocation of blame, the value questions at the gate, which loop dominates. There the second pass is meant to make the analysis more rigorous and easier to defend, for example by reporting a dominance claim that isn't yet established, an exonerating metric that is itself confounded, or an argument that holds two statements that cannot both be true; the second pass is instructed never to change the call. One caveat from testing: it is verbose, so rank its objections and surface only the few that would actually change the decision.")
 
 # ---------- S13.5 YOU CONTROL IT (governance + retirement) ----------
 s=slide()
@@ -427,8 +427,8 @@ card(s,6.85,1.95,5.78,3.05,fill=GTINT,border=GREEN)
 tb(s,7.15,2.2,5.2,0.9,"High-stakes adjudication — a second, independent frontier model",19,GREEN,bold=True)
 tb(s,7.15,3.55,5.2,1.4,[("For legal exposure, contested blame, decisions that bind people.",16,False,INK),
     ("We used Fable 5 — run blind, then adversarial.",16,True,GREEN)],16,INK,sp=6)
-banner(s,"A rigour-and-defensibility check, not a safety net: it sharpens a sound analysis, safely — but catching what the disciplined first pass missed is unproven.",y=5.2,h=1.35)
-note(s,"One practical question: which model should run this? The engine is designed for a strong model — a top-tier frontier model for execution, because nearly every step leans on the model's own reasoning: judging a source, running a real search for counter-evidence, catching its own confident mistakes. In building the engine we ran it on Opus 4.8. But for the highest-stakes work — legal exposure, contested blame, a decision that binds people — add a second pass: a different frontier model, brought in to adjudicate. We used Fable 5. Here's the honest, tested part: its benefit at catching an error the disciplined first pass missed is unproven — on our own testing, the first pass already caught the constructible ones. What the second pass does do, reliably and safely, is sharpen a sound analysis: it flags where a load-bearing claim isn't yet established, without corrupting a correct call. Treat it as a rigour-and-defensibility check, not a safety net.")
+banner(s,"The second pass is a check meant to make a sound analysis more rigorous and easier to defend. No test of that benefit is named in the engine's architecture document, and whether the check finds errors that the first pass missed is unproven.",y=5.2,h=1.35)
+note(s,"One practical question: which model should run this? The engine is designed for a strong model — a top-tier frontier model for execution, because nearly every step leans on the model's own reasoning: judging a source, running a real search for counter-evidence, catching its own confident mistakes. In building the engine we ran it on Opus 4.8. But for the highest-stakes work — legal exposure, contested blame, a decision that binds people — add a second pass: a different frontier model, brought in to adjudicate. We used Fable 5. Whether the second pass finds an error that the first pass missed is unproven: in our own testing, the first pass had already found every error that we were able to construct. The second pass is meant to make a sound analysis more rigorous and easier to defend: it reports load-bearing claims that are not yet established, and it is instructed never to change the call. No test of that benefit is named in the engine's architecture document. Treat the second pass as a check with that intended benefit, not as a guarantee that errors will be found.")
 
 # ---------- S15 ON A WEAKER MODEL ----------
 s=slide()
