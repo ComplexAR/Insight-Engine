@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# Self-contained generator for Insight-Engine-Explainer.pptx (27 slides, Anthropic palette).
+# Self-contained generator for Insight-Engine-Explainer.pptx (28 slides, Anthropic palette).
 # Requires: pip install python-pptx --break-system-packages
 # Run: python3 Insight-Engine-Explainer-BUILD.py  -> writes the .pptx next to this script.
 # This is the consolidated final build (was build_deck_v2 -> patch_v3..v8 in an ephemeral scratchpad).
@@ -111,7 +111,7 @@ label(s,"THE MAP")
 headline(s,"One architecture — here is the whole of it.")
 _ov=[("THE IDEA — two jobs, one rule","Reveal what's hidden  ·  Verify what's there  ·  the value calls stay yours",BLUE),
      ("THE PIPELINE — runs silently, except the gate","Triage → Provocation → Verify & grade → Disconfirm → Systems pass (conditional) → Deep-core routing → Grade-lock → Forced gate → Decision brief",GREEN),
-     ("THE INTERFACE — five commands","analyse  ·  verify  ·  render  ·  track  ·  adjudicate",BLUE),
+     ("THE INTERFACE — six commands","analyse  ·  two-pass  ·  verify  ·  render  ·  track  ·  adjudicate",BLUE),
      ("THE MODEL LAYER — execution + assurance","A frontier model executes. For the highest stakes, an independent adjudication pass (Step 10) — opt-in, off by default.",GREEN)]
 for _i,(_hd,_bd,_c) in enumerate(_ov):
     _col=_i%2; _row=_i//2; _x=0.70+_col*6.07; _y=1.80+_row*1.92
@@ -168,7 +168,7 @@ A="/insight-engine:analyse"
 GY=1.50; GP=1.38; CW=3.75; CH=1.26; COLP=4.05
 cells=[
  ("STEP 1","Triage","size the effort first",BLUE,A,CARD,BORD,MUTE,BODY),
- ("STEP 2","Scoping","optional clarifying Qs",BLUE,A,CARD,BORD,MUTE,BODY),
+ ("STEP 2","Scoping","optional Qs · 2a: two passes",BLUE,"/insight-engine:analyse · /insight-engine:two-pass",CARD,BORD,MUTE,BODY),
  ("STEP 3","Provocation","surface what hides",BLUE,A,CARD,BORD,MUTE,BODY),
  ("STEP 4","Verification","grade every claim",GREEN,"/insight-engine:verify",CARD,BORD,MUTE,BODY),
  ("STEP 5","Systems pass","conditional",BLUE,A,CARD,BORD,MUTE,BODY),
@@ -211,13 +211,31 @@ label(s,"STEP 2 · OPTIONAL SCOPING")
 headline(s,"Five questions you can answer — or skip.")
 card(s,0.70,1.95,11.93,3.35)
 tb(s,1.05,2.18,11.2,3.0,[("Before the analysis, the engine offers up to five clarifying questions — one thing each, all skippable:",16,False,BODY),
-   ("1 · The trouble — what is going wrong, stated as the symptom not the diagnosis, and why now.",15,False,INK),
+   ("1 · The problem — what is going wrong, stated as the symptom not the diagnosis, and why now.",15,False,INK),
    ("2 · The owner — whose problem this is, who acts on the answer, and who else will read it.",15,False,INK),
    ("3 · Success & stakes — what a good outcome looks like, what counts as a serious cost, whose costs matter most.",15,False,INK),
    ("4 · Constraints & scope — what is fixed, and what is explicitly in and out (scope is where the largest hiddens hide).",15,False,INK),
    ("5 · Party-held material — documents or figures only you hold; upload them.",15,False,INK)],15,INK,sp=7)
 banner(s,["Skip any or all — nothing blocks.","Whatever you don't answer, the engine fills with a stated assumption and marks it as one."],y=5.55,h=1.30)
 note(s,"S5b scoping note")
+
+# ---------- S5c TWO PASSES (Step 2a) ----------
+s=slide()
+label(s,"STEP 2a · TWO PASSES · OPT-IN")
+headline(s,"Two passes, merged before the gate.")
+card(s,0.70,1.95,5.95,3.40,fill=CARD,border=BLUE)
+tb(s,1.0,2.15,5.4,0.5,"What /insight-engine:two-pass does",18,BLUE,bold=True)
+tb(s,1.0,2.80,5.4,2.5,[("• The instance running the analysis carries out Steps 1 and 2 and the merge; it carries out no pass if it can start new instances.",14,False,INK),
+    ("• Two new instances each carry out Steps 3 to 6; neither is given the other's output.",14,False,INK),
+    ("• Each claim or finding is kept once; differing grades and contradictions are checked against the source.",14,False,INK),
+    ("• Grade-lock runs once on the merged set; you answer the gate questions once.",14,False,INK)],14,INK,sp=5)
+card(s,6.85,1.95,5.78,3.40,fill=GTINT,border=GREEN)
+tb(s,7.15,2.15,5.2,0.5,"The evidence, and its limits",18,GREEN,bold=True)
+tb(s,7.15,2.80,5.2,2.5,[("• Test, ten public cases (December 2026): each merged analysis contained more findings that were material and correct than either single analysis — 7.65 more on average.",15,False,INK),
+    ("• In the test, finished analyses were merged; merging before the gate is untested.",15,False,INK),
+    ("• Cost in the test: about three times one analysis; under this step, not measured.",15,False,INK)],15,INK,sp=6)
+banner(s,"Opt-in: the engine offers two passes once, at Step 2a, and carries them out only if you say yes or ask for them.",y=5.60,h=1.1)
+note(s,"At Step 2a, the engine offers two passes: a pass is one run through Steps 3 to 6. If you accept the offer, or type the two-pass command yourself, the engine carries out two passes and merges them. If you type the two-pass command yourself, the engine carries out Steps 1 and 2 first; if Step 1 finds the problem trivial, the engine gives a short answer, and carries out the two passes only if you ask again. The instance running the analysis carries out Steps 1 and 2, then starts two new instances, and each new instance carries out one pass; neither new instance is given the other's output. The instance running the analysis does not carry out a pass itself, so there are two passes in total. Where the instance running the analysis cannot start new instances, that instance carries out both passes, one after the other, and the second pass is then not independent of the first. The instance running the analysis then merges the two outputs: it keeps every claim and finding from both outputs, keeps once, in the plainer of the two wordings, a claim or finding that appears in both, renumbers the claims and findings, and, where both passes drew a systems map, combines the two maps within the size limits of Step 5. Where the two outputs give a claim different grades, or contradict each other on a fact, the instance running the analysis checks the claim against the source and keeps what the check supports; where that instance cannot check, it keeps the grade that claims less verification, or keeps both contradicting statements, each graded unverified, and it adds nothing else of its own. The instance running the analysis then locks the grades once, on the merged set. Because the merge happens before the gate, you answer the gate questions only once. In a test on ten public cases in December 2026, a judge who was not told which analysis was which counted the findings that were material and correct. In every case, each merged analysis, made from two analyses of the same case, had more of those findings than either of those two analyses: on average, 7.65 more. In that test, the two analyses were finished before they were merged. That is one of four ways in which the test differs from this step, so how many more findings this step produces has not been measured. In the test, a merged analysis cost about three times as much as one analysis; the cost under this step has not been measured. The engine carries out two passes only if you say yes to the offer or ask for them.")
 
 # ---------- S6 PROVOCATION ----------
 s=slide()
@@ -374,13 +392,13 @@ tb(s,1.0,2.75,5.4,2.6,[("• a separate subagent, its own isolated context",15,F
     ("• discrepancies fold in under grade-lock; you own the call",15,False,INK)],15,INK,sp=7)
 card(s,6.85,1.85,5.78,3.55)
 tb(s,7.15,2.08,5.2,0.5,"Which independent adjudicator (strongest first)",18,CORAL,bold=True)
-tb(s,7.15,2.66,5.2,2.7,[
-    [("A · different-LAB model (GPT-5.6 Sol, Gemini, Grok, or any OpenAI-compatible endpoint) — strongest; runs ALONGSIDE the Anthropic model, never alone. Invoked by an API call — the engine guides set-up. ",13,False,INK),("OpenAI live-verified; Gemini/Grok built to spec, not yet live-smoked; opt-in, off by default; data leaves the boundary, so privileged/confidential blocked by default — overridable by a deliberate, logged act.",13,False,DAMBER,F,True)],
-    ("B · a different in-house model (Fable 5)",13,False,INK),
-    ("C · a panel of 2+ blind Opus instances — divergence is the signal",13,False,INK),
-    ("D · a self-adversarial reset (weakest)",13,False,INK)],13,INK,sp=7)
+tb(s,7.15,2.82,5.2,2.5,[
+    [("A · different-LAB model (GPT-6.3 Astra, Gemini 4 Carbon, Grok 4.7, or any OpenAI-compatible endpoint) — strongest; runs ALONGSIDE the Anthropic model, never alone. Invoked by an API call — the engine guides set-up. ",12,False,INK),("OpenAI connection tested; Gemini and Grok connections follow published instructions, not yet tested; opt-in, off by default; data leaves the boundary, so privileged/confidential blocked by default — overridable by a deliberate, logged act.",12,False,DAMBER,F,True)],
+    ("B · a different in-house model (Fable 5.2)",12,False,INK),
+    ("C · a panel of 2+ blind Opus instances — divergence is the signal",12,False,INK),
+    ("D · a self-adversarial reset (weakest)",12,False,INK)],12,INK,sp=4)
 banner(s,[("Always a check on the Anthropic model's finished analysis — the adjudicator never flips the call.  ",15,True,WHITE),("Declare the rung reached; same-model agreement is stability, not proof.",15,True,GOLD)],y=5.6,h=1.15)
-note(s,"So how is that second pass actually invoked? As a subagent — a separate agent with its own isolated context, handed the facts and the grade-locked spine from the Anthropic model's analysis, but not that model's reasoning, so it can't anchor on it. Be clear on one thing: adjudication always uses two or more models. The different-lab model never runs on its own — it checks the work of the Anthropic frontier model that produced the analysis. It runs blind first — re-derive, and see if it reaches the same call — then adversarial: try to break the load-bearing claims and the call. It hands back a list of discrepancies, which fold in under grade-lock; you still own the final call. The rung it runs on depends on what is set up, strongest first. Strongest is a different-lab model — GPT-5.6 Sol, Google's Gemini, xAI's Grok, or any other lab through an OpenAI-compatible endpoint — because a different training lineage gives the most decorrelated blind spots; the harness is built for all of them, though OpenAI is the one verified live, with Gemini and Grok built to each lab's current API but not yet live-smoked; it is opt-in and off by default, and blocked by default for confidential or legal matters — overridable only by a deliberate, logged act. Next best is a different in-house model like Fable 5. If neither is set up, run a panel of two or more blind Opus instances and read where they diverge — a same-model cross-check, not independent adjudication. Weakest of all, a self-adversarial reset. Every rung is opt-in and costs credits or setup, so nothing runs on its own. Whichever rung it lands on, the engine should say so — because same-model agreement is stability, not proof.")
+note(s,"So how is that second pass actually invoked? As a subagent — a separate agent with its own isolated context, handed the facts and the grade-locked spine from the Anthropic model's analysis, but not that model's reasoning, so it can't anchor on it. Be clear on one thing: adjudication always uses two or more models. The different-lab model never runs on its own — it checks the work of the Anthropic frontier model that produced the analysis. It runs blind first — re-derive, and see if it reaches the same call — then adversarial: try to break the load-bearing claims and the call. It hands back a list of discrepancies, which fold in under grade-lock; you still own the final call. The rung it runs on depends on what is set up, strongest first. Strongest is a different-lab model — OpenAI's GPT-6.3 Astra, Google's Gemini 4 Carbon, xAI's Grok 4.7, or any other lab through an OpenAI-compatible endpoint — because a different training lineage gives the most decorrelated blind spots; the harness is built for all of them. In our own set-up, only the connection to OpenAI has been tested by sending a request to OpenAI's service and receiving a correct reply. The connections to Gemini and Grok follow each company's current published instructions, but neither connection has yet been tested by sending a request to that company's service. It is opt-in and off by default, and blocked by default for confidential or legal matters — overridable only by a deliberate, logged act. Next best is a different in-house model like Fable 5.2. If neither is set up, run a panel of two or more blind Opus instances and read where they diverge — a same-model cross-check, not independent adjudication. Weakest of all, a self-adversarial reset. Every rung is opt-in and costs credits or setup, so nothing runs on its own. Whichever rung it lands on, the engine should say so — because same-model agreement is stability, not proof.")
 
 # ---------- S14 WHERE THE SECOND PASS EARNS ITS KEEP ----------
 s=slide()
@@ -445,10 +463,11 @@ tb(s,7.15,2.85,5.2,1.6,[("• source tiers less reliable",16,False,INK),("• th
 banner(s,[("The polish is itself a risk — grades and caveats can make a weak answer look more defensible than it is. ",17,True,WHITE),("The assurance is only as good as the model underneath.",17,True,GOLD)],y=4.85,h=1.6)
 note(s,"And the other direction — what if you run it on a weaker model? The scaffolding survives: the gate still makes you own the value calls, the grades and caveats still travel. But what fills that scaffold degrades. A weaker model grades sources less reliably, runs a thinner search for counter-evidence, and carries more confident errors while being worse at catching them — and the engine relies on the model catching itself. The warning worth stating plainly: the engine cannot add reasoning the model doesn't have. It disciplines and exposes the model's work; it does not rescue it. And its own polish is a risk — the grades and caveats can make a weak answer look more defensible than it is. The assurance is only ever as good as the model underneath it.")
 
-# ---------- S12 FIVE COMMANDS ----------
+# ---------- S12 SIX COMMANDS ----------
 s=slide()
-label(s,"THE INTERFACE"); headline(s,"Five commands.")
+label(s,"THE INTERFACE"); headline(s,"Six commands.")
 cmds=[("/insight-engine:analyse","Runs the whole pipeline, end to end."),
+      ("/insight-engine:two-pass","Opt-in (Step 2a): two passes of Steps 3 to 6, neither given the other's output, merged before the gate."),
       ("/insight-engine:verify","Fact-checks a set of claims, or a single premise."),
       ("/insight-engine:render","Re-voices a finished analysis for a reader — never changing a grade."),
       ("/insight-engine:track","Keeps an investigation live as new facts arrive."),
@@ -458,7 +477,7 @@ for i,(cm,bd) in enumerate(cmds):
     card(s,x,y,5.80,1.55)
     tb(s,x+0.32,y+0.22,5.25,0.5,cm,17,BLUE,bold=True,font="Consolas")
     tb(s,x+0.32,y+0.80,5.2,0.6,bd,14,BODY)
-note(s,"All of this runs through five commands. Analyse runs the whole pipeline you've just seen. Verify runs the fact-checking layer on its own — a set of claims, or a single premise you want pressure-tested. Render re-voices a finished analysis for a particular reader — a board, a regulator, opposing counsel, a family — without ever changing a claim or a grade to suit the audience, and carrying a core of caveats no version is allowed to drop. Track keeps an investigation alive as new facts arrive, re-verifying the spine and telling you if the call has moved. And adjudicate is the opt-in independent second pass — the L4.5 layer — that brings in one or more separate models to check a finished high-stakes analysis.")
+note(s,"All of this runs through six commands. Analyse runs the whole pipeline you've just seen. The two-pass command starts Step 2a, two passes, inside an analysis. Verify runs the fact-checking layer on its own — a set of claims, or a single premise you want pressure-tested. Render re-voices a finished analysis for a particular reader — a board, a regulator, opposing counsel, a family — without ever changing a claim or a grade to suit the audience, and carrying a core of caveats no version is allowed to drop. Track keeps an investigation alive as new facts arrive, re-verifying the spine and telling you if the call has moved. And adjudicate is the opt-in independent second pass — the L4.5 layer — that brings in one or more separate models to check a finished high-stakes analysis.")
 
 # ---------- S14b RENDER (Step 11) ----------
 s=slide()

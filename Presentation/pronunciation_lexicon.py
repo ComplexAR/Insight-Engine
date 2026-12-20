@@ -17,6 +17,7 @@ LEXICON = [
     (r"\bcowork\b",       "co-work"),
     (r"\bdecorrelated\b", "dee-correlated"),
     (r"\bDecorrelated\b", "Dee-correlated"),
+    (r"\bof real feedback\b", "of reel feedback"),
     (r"\bverbatim\b",     "verr-bay-tim"),
     (r"\bVerbatim\b",     "Verr-bay-tim"),
 ]

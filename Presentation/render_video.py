@@ -36,10 +36,10 @@ RATE   = "+40%"
 W, H, FPS = 1920, 1080, 2
 PXIN   = W / 13.333
 RED    = (222, 22, 22)
-EXPECTED_SLIDES = 27
+EXPECTED_SLIDES = 28
 SENTINEL = "# ::IE-RENDER-EOF::"
 DATE   = os.environ.get("IE_DATE", "2026-07-14")
-OUT    = os.path.join(HERE, f"Insight-Engine-Explainer-Narrated-Ryan-1.4x-27slide-synced-{DATE}.mp4")
+OUT    = os.path.join(HERE, f"Insight-Engine-Explainer-Narrated-Ryan-1.4x-{EXPECTED_SLIDES}slide-synced-{DATE}.mp4")
 os.makedirs(WORK, exist_ok=True)
 
 import importlib.util as _ilu

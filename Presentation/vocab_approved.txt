@@ -2,6 +2,7 @@ able
 about
 above
 absent
+accept
 account
 accumulate
 across
@@ -20,6 +21,7 @@ adversarial
 adversarially
 affected
 after
+again
 against
 agent
 agreement
@@ -34,6 +36,7 @@ alternatives
 always
 amount
 analyse
+analyses
 analysis
 analytic
 anchor
@@ -45,6 +48,7 @@ anthropic's
 anyone
 anything
 apart
+appears
 applied
 applies
 architected
@@ -68,9 +72,11 @@ assumes
 assumption
 assumptions
 assurance
+astra
 attention
 audience
 auditable
+average
 avoid
 back
 backing
@@ -117,9 +123,11 @@ cancel
 cannot
 capable
 capstone
+carbon
 careful
 carried
 carries
+carry
 carrying
 case
 cases
@@ -159,8 +167,10 @@ closeness
 closes
 closure
 code
+combines
 come
 comes
+command
 commands
 commits
 community's
@@ -181,20 +191,27 @@ confirmation
 confirmed
 confirming
 confounded
+connection
+connections
 conspicuously
 construct
 constructible
 contested
 context
+contradict
+contradicting
+contradiction
 contradicts
 control
 controlled
 converges
 core
+correct
 corroborated
 cost
 costs
 counsel
+counted
 counter
 counter-evidence
 counts
@@ -208,6 +225,7 @@ crisp
 cross-check
 crucially
 current
+december
 decide
 decides
 deciding
@@ -237,9 +255,11 @@ design
 designed
 diagnosis
 different
+differs
 digs
 direct
 directive
+directly
 disagree
 discipline
 disciplined
@@ -263,6 +283,7 @@ done
 down
 downstream
 draft
+drew
 drift
 drive
 drop
@@ -366,6 +387,7 @@ genuine
 genuinely
 gets
 give
+given
 gives
 goal
 goes
@@ -426,11 +448,13 @@ independent
 independently
 indication
 inherits
+inside
 insight
 instance
 instances
 instead
 instructed
+instructions
 intelligence
 interactively
 interested
@@ -450,6 +474,7 @@ it's
 itself
 jobs
 jointly
+judge
 judgement
 judging
 judgment
@@ -523,9 +548,13 @@ mean
 meaning
 means
 meant
+measured
 measures
 mechanism
 merely
+merge
+merged
+merges
 metric
 mind
 minutes
@@ -555,6 +584,7 @@ naturally
 nearly
 needs
 negation
+neither
 never
 next
 nine
@@ -571,6 +601,7 @@ nowhere
 number
 objections
 off-by-default
+offer
 offered
 offers
 official
@@ -581,6 +612,7 @@ online
 only
 open
 openai
+openai's
 openai-compatible
 opens
 operate
@@ -596,7 +628,10 @@ order
 ordinary
 origin
 other
+other's
 outcome
+output
+outputs
 outside
 over
 over-analysis
@@ -625,6 +660,7 @@ pieces
 pipeline
 place
 plain
+plainer
 plainly
 plug-in
 plus
@@ -689,6 +725,7 @@ ready
 real
 really
 reasoning
+receiving
 recommends
 record
 recorded
@@ -706,10 +743,13 @@ remain
 remains
 render
 rendering
+renumbers
+reply
 report
 reporting
 repository
 reputable
+request
 rescue
 research
 reset
@@ -721,6 +761,7 @@ restates
 resting
 rests
 result
+results
 reveal
 revealing
 reveals
@@ -765,11 +806,14 @@ secondary
 seeing
 seen
 self-adversarial
+sending
 separate
+separately
 separates
 separating
 serious
 serves
+service
 session
 set-aside
 set-up
@@ -802,6 +846,7 @@ single-pass
 sink
 sits
 situations
+size
 sized
 skip
 skippable
@@ -836,6 +881,7 @@ standing
 stands
 start
 starting
+starts
 stated
 statements
 states
@@ -861,6 +907,7 @@ such
 suit
 supplies
 support
+supports
 suppose
 surface
 surfaces
@@ -906,11 +953,14 @@ tier
 tiered
 tiers
 time
+times
 tipping
 tips
 together
+told
 tool
 top-tier
+total
 touches
 traces
 track
@@ -927,6 +977,7 @@ treating
 treats
 triage
 tries
+trivial
 trouble
 true
 trust
@@ -937,6 +988,8 @@ turned
 turns
 twelve
 twice
+two-pass
+type
 un-settleable
 unaided
 unambiguously
@@ -980,6 +1033,7 @@ walkthrough
 want
 warning
 watch
+ways
 we're
 weak
 weaker
@@ -1004,7 +1058,9 @@ will
 willing
 wins
 with
+within
 without
+wordings
 work
 works
 world
@@ -1018,3 +1074,4 @@ xai's
 you've
 your
 yours
+yourself
