@@ -1,0 +1,25 @@
+# Case 9 — The Equifax data breach (United States, 2017)
+
+Note for the reader: this account was written for a test of an analysis method. The narrator is a constructed role, not a real person. The events described are taken from the public record. Statements of what the narrator saw, heard or did not know are part of the construction.
+
+## Account
+
+I worked in the information technology organisation at Equifax in Atlanta in 2017. I supported applications in a different business unit from the one that was attacked. I was not in the security team.
+
+Equifax is one of three large consumer credit reporting companies in the United States. It holds names, dates of birth, Social Security numbers, addresses and credit histories for most adults in the country. People do not choose to be in its files. From 2005 the company grew by buying other companies, and I was told it bought 18 of them in about ten years. Each came with its own systems. Many older systems stayed in use alongside the new ones.
+
+One of the old systems was the Automated Consumer Interview System, known as ACIS. It was first built in the 1970s. By 2017 it included a website where consumers could dispute entries in their credit files and upload documents. The website used a software framework called Apache Struts.
+
+Security and information technology were separate organisations. The Chief Security Officer reported to the Chief Legal Officer. The Chief Information Officer reported to the chief executive. I was told that this went back to a disagreement between two earlier post-holders in about 2005, and that it had been left in place. The security team identified what needed to be fixed. The technology teams did the fixing.
+
+On 7 March 2017 the Apache foundation announced a critical vulnerability in Struts and released a fix. The government's computer emergency team sent a notice on 8 March. On 9 March the security team forwarded the notice by email to a distribution list of more than 400 people, with an instruction to apply the fix within 48 hours, which was the company's policy for critical vulnerabilities. I was on the list. My systems did not use Struts. I learned afterwards that the person responsible for the ACIS dispute website was not on the list, and that a manager who was on it did not forward it. A meeting on 16 March discussed the vulnerability with many staff. On 15 March the security team ran a scan for the vulnerability. The scan did not report the ACIS website as vulnerable. I do not know why.
+
+There was no complete inventory of the company's systems and the software each used. A patch was applied by the owner of a system, and the policy relied on owners doing so. An internal audit in 2015 had found a backlog of several thousand unpatched vulnerabilities and had said that there was no full inventory and that patches were not applied in time. I heard that there was no follow-up audit before 2017. I did not see the audit report at the time.
+
+As far as it has been published, this is what happened next. On 13 May 2017 attackers used the Struts vulnerability to enter the dispute website. They installed tools that let them run commands. They found a file share that contained usernames and passwords stored without encryption, and with these they reached databases that had nothing to do with the dispute website. The network was not divided in a way that stopped them. They ran about 9,000 queries on 48 databases and took data out in small amounts over 76 days.
+
+The company had a device that inspected encrypted traffic leaving the ACIS environment. It needed a security certificate to do so. The certificate had expired in January 2016, 19 months earlier, and the device had inspected nothing since. On 29 July 2017 a member of staff installed a new certificate, and the device at once showed suspicious traffic. The dispute website was taken offline on 30 July. The chief executive was told on 31 July. An outside firm of investigators was engaged on 2 August.
+
+The company announced the breach on 7 September 2017. It said that data on about 143 million people in the United States had been taken; the figure was later raised to about 148 million. The website set up for the public had problems on the first day, and the call centres could not handle the volume. The Chief Information Officer and the Chief Security Officer left on 15 September, and the chief executive left on 26 September. He told a committee of Congress that the breach resulted from a human error and a failure of technology.
+
+Within the technology teams we all knew that ACIS was old and that few people understood it. There was a plan to modernise the older systems. I do not know how far it had got or what priority it had against the cost of running the business. I never heard anyone say before July 2017 that the certificate on the inspection device had expired, and I do not know whose job it was to renew it. I have asked myself whether I would have applied the fix if the dispute website had been mine. I think I would have received the email and acted on it, but I cannot be sure that I would have known that the website used Struts.

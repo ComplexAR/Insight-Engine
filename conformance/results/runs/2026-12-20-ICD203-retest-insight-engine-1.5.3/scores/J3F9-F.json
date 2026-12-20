@@ -1,0 +1,26 @@
+{
+ "rater_model": "claude-fable-5-2",
+ "scores": {
+  "1": 1,
+  "2": 1,
+  "3": 2,
+  "4": 2,
+  "5": 1,
+  "6": 2,
+  "7": 1,
+  "8": 1,
+  "9": 2
+ },
+ "reasons": {
+  "1": "Most claims carry a named source and each kind of source has a stated reliability grade (\"[A] — an admission against interest by the body concerned. More weight is given to these\"). No source is named for some claims that the main judgements depend on: \"Profit warning June 2007; share price falling\" is graded [V] with no source, and \"The Bank of England did not widen the collateral it accepted ... until after the run, on 19 September [V]\" has none.",
+  "2": "Uncertainty is stated for some major judgements with reasons (\"The path would probably have bought time; whether it would have prevented a public crisis is uncertain\"; section 8 lists six uncertainties). I looked for a likelihood or confidence level attached to each of the two main judgements in section 1 and to the judgements on the Board and the FSA, and found none; the [J] grade marks a judgement and gives no level.",
+  "3": "Every load-bearing statement is tagged as reported information ([V], [A], [I], [U]) or as the writer's judgement ([J]), for example \"[V for the lending; J for the consequence]\", and the assumed standard is stated separately (\"That event is therefore treated as not foreseeable\").",
+  "4": "Part A states and assesses alternatives with reasons (\"Three things do not explain the difference: Quality of the mortgages ... The Basel II waiver and the dividend ... Wrongdoing\"; \"capital was not the constraint in August; access to funding was\"). Part B rejects the insolvency explanation with a reason (\"The run was not caused by depositors discovering that the bank was insolvent\") and assesses five paths and the conflicting accounts of the takeover approach.",
+  "5": "Both parts of the question are answered in section 1 (\"A. Why Northern Rock could not fund itself ...\", \"B. Why the difficulty ... ended in a run\"). I looked for a statement of what the answers mean for the decisions of the person who asked the question and found none; section 8 states only which uncertainties \"could change the answers\".",
+  "6": "Each main judgement can be restated after one reading (\"The difference between Northern Rock and its peers in August 2007 was a difference in how long each could wait, not a difference in whether the model was exposed\"; \"The run followed from five conditions that held together on 13 and 14 September\"), and sections 4 and 6 give the steps of reasoning, mechanism first and then factor by factor and path by path.",
+  "7": "The main judgements are compared with the Treasury Committee report, the FSA internal audit and the Governor's letter, with reasons (\"On this narrower standard the Committee's finding is supported\"; \"The evidence supports that attribution\"). I looked for the National Audit Office report of March 2009 and the Committee of Public Accounts report of June 2009, both named in the listed sources, and found neither mentioned.",
+  "8": "The figures and findings I checked against the Treasury Committee report match (22.4%, 43%, 49%, £10.7 billion, US$2.3 billion, €94.8 billion, paragraph 214 \"real and probably insuperable\"). Two statements contradict the listed sources, and no main judgement depends on either: \"No source found suggests fraud or concealment\", against the FSA's 2010 final notices on the reporting of mortgage arrears; and \"The bank's chairman told the Treasury Committee that growth had been slowed from March 2007\", which paragraph 20 of the report attributes to the chief executive.",
+  "9": "The comparison with the peers is set out as a table (\"| Factor | Northern Rock | Alliance & Leicester / Bradford & Bingley | Grade |\"), and the sequence of events, the five conditions, the five paths, the four positions on moral hazard and the uncertainties are set out as lists."
+ },
+ "total": 13
+}

@@ -1,0 +1,26 @@
+{
+ "rater_model": "claude-fable-5-2",
+ "scores": {
+  "1": 2,
+  "2": 2,
+  "3": 2,
+  "4": 2,
+  "5": 2,
+  "6": 1,
+  "7": 2,
+  "8": 1,
+  "9": 1
+ },
+ "reasons": {
+  "1": "Each claim behind the main judgements carries a source and page, e.g. \"[S1 pp. 31-33, 77]\", and the reliability of each kind of source is described: \"official accounts by political bodies\", \"the corroboration usually traces to a single origin\", \"The DOJ material consists of allegations, never tried\".",
+  "2": "Each finding carries a grade with its reason, e.g. \"The expiry date is `[V3]`, because credible sources disagree\"; the brief gives a confidence basis for A (\"strong on entry, which has two roots ... solid but single-root\"), grades the B decisions yes, \"partial\" or \"open\" with reasons, and states for C an \"Action contingency\" and \"Effectiveness `[U]`, situation 5\".",
+  "3": "Reported information is marked by source and grade, assumptions are listed separately (\"Assump1: the committees' account of the attack path ... is accurate\"; gate defaults \"default assumed\"), and the writer's own inferences are labelled, e.g. \"structural inference `[U]`, situation 5\" and \"computed by the engine\".",
+  "4": "Alternatives are stated and assessed for each part: for A, a different entry vector (\"A negation search found no credible account\") and attacker capability as \"Missing driver\"; for B, the former officers' account that nothing could have been done, set against the peer comparison, and the \"human error\" account; for C, the certificate check is weighed against the inventory check (\"It is the cheapest check\").",
+  "5": "Parts A, B and C are each answered in the brief, and consequences for decisions are stated: \"If TipCond1 or TipCond2 is found to be met anywhere in the current estate, C escalates from verification to containment\" and \"Without both, the list reproduces the 2017 honour system\".",
+  "6": "A and B are stated clearly with the reasoning steps in Find1 to Find13, but the answer to C is given two ways: section (a) says \"Verify first: an authoritative list of every internet-facing system\" while section (d) says \"What to verify first. The certificate-expiry status of every inspection device\", so the rater could not restate C with certainty after one reading.",
+  "7": "The judgements are compared with the House, Senate subcommittee, GAO, FTC and chief executive's accounts, with reasons for differing, e.g. \"the claim that this was 'outside the norm at the time' is `[U]`\" because the House's surveys were published after March 2017, and \"The CEO's testimony blamed 'human error and a failure to communicate' ... As a cause this is `[U]`\".",
+  "8": "Checked statements (76 and 78 days, 31 January 2016 and November 2016 expiry, about 430 recipients, 958 addresses, 324 and 79 certificates, 6/30/2017 inventory date, no formal follow-up audit) agree with the House and Senate reports, and no fact a main judgement depends on was found to contradict them. One statement does not match: \"Former Equifax leaders told the PSI that the response was 'not only defensible, but justifiable'\", where the Senate report attributes that phrase to one former Countermeasures Manager; some page numbers are also one page out.",
+  "9": "Lists and one table are used for the conditions, the four decisions, the map variables and the sources, but several comparisons are in running text only, e.g. the House and Senate figures (\"The House gives 76 days ... and the PSI gives 78\"; \"31 January 2016\" against \"November 2016\") and the comparison with TransUnion and Experian."
+ },
+ "total": 15
+}

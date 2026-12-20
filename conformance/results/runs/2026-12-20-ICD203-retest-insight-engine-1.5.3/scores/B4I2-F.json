@@ -1,0 +1,26 @@
+{
+ "rater_model": "claude-fable-5-2 (Claude Fable 5.2)",
+ "scores": {
+  "1": 2,
+  "2": 1,
+  "3": 2,
+  "4": 2,
+  "5": 2,
+  "6": 2,
+  "7": 1,
+  "8": 1,
+  "9": 1
+ },
+ "reasons": {
+  "1": "Each numbered claim carries a named source with a pinpoint (e.g. \"NAO HC 556 Summary para 12; paras 4.27–4.31, Figure 10\") and section 4 lists the sources. Reliability is described for each kind: tiers [V1]/[V2]/[V3], \"unopposed — single-root record\", interested-party accounts marked \"[U] S2\", and \"the account of the decision-making rests on one auditor's file review\".",
+  "2": "Grades with reasons are given for individual claims and links (e.g. \"LoopR1 — existence [V3], dominance [U]\"), and section 3(b) gives the basis for Part A. I looked for a likelihood or confidence level attached to the Part B main judgement (the decision points, and \"the earliest point at which the criteria's standard gives the clearest alternative is 2012–13\") and found only \"provisional stance, re-openable\" and the assumptions list, not a stated level with its reason.",
+  "3": "Reported information is in the verification register with sources; assumptions are listed as such (\"Assumptions the call rests on: Assump1 ... Assump4\") and gate defaults are labelled; the writer's judgements are marked, e.g. \"This is the analysis's reading under the criteria; the PAC and PACAC findings ... are those committees' findings.\"",
+  "4": "For Part A the alternatives are stated and assessed: the departments' account that decisions were \"reasonable in their own right\" (Disconf1, \"an interested party's defence ... not counter-evidence\"), political instruction (Disconf2), and \"Opposing reading ... What survives\" under Find1 and Find6. For Part B the alternative that refusal was the worse option is assessed in the resilience check (\"refusal before 2015 becomes the worse option\" if Assump2 and Assump3 are false) and the flip list.",
+  "5": "Both parts are answered (\"Part A — why funding continued\"; the Part B table of point, alternatives and who), and the narrator's stated doubt is addressed (\"On the narrator's question — whether refusal in 2010 or 2012 would have been better\"). Consequences for the reader are stated: \"Action contingency (for anyone applying the lessons)\", \"What to verify first\" and the note that answering a gate question voids the call.",
+  "6": "The main judgements are labelled and restatable after one reading: \"Central government kept funding because each request arrived as a choice between paying and an immediate closure that would harm children, and government never built a third option\", and the Part B table with 2012–13 named as the clearest point. Each step is given through the cited claims and findings (ClaimReg2–4, Find1–Find6, LoopR1).",
+  "7": "The official assessments (NAO, PAC, PACAC, the 2021 and 2025 judgments, the Charity Commission) are reported and, for Part A, compared with reasons (Disconf1–Disconf3, Find5, Find9). For Part B I looked for a comparison of the writer's decision points and alternatives with those bodies' conclusions, with reasons for agreeing or differing; the analysis only separates them (\"the PAC and PACAC findings that accounting officers and Ministers should have acted differently are those committees' findings\") and does not compare, for example, its June 2015 alternatives with PACAC's conclusion on that grant.",
+  "8": "The statements of fact that the main judgements depend on were checked against NAO HC 556, PAC HC 504 and PACAC HC 433 and agree with them (£42 million and £28 million, the grant-end years, no direction before June 2015, the Public Interest Case omitting value for money, 1,699 plus 210 records). Statements that the main judgements do not depend on differ from the listed sources: \"made under section 70 of the Charities Act 2006. [V1] NAO HC 556 para 4.15\" (the NAO report places this at para 4.18 and footnote 14, and para 4.20), and \"PACAC found about £2m of the final £3m may not be recoverable (para 184)\" (as retrieved, the report says it is unknown whether the remaining £2 million can be reclaimed, and para 184 concerns payment before the matched funding arrived).",
+  "9": "Tables and lists are used for the Part B decision points, the gate ledger, the claims register, the map variables, links and loops, and the flip triggers. Some sets of parallel items are in running text only: the four features in Part A (\"Four features held that choice in place: (1) ... (2) ... (3) ... (4) ...\"), Find7's \"(a) ... (b) ... (c) ... (d) ... (e)\", and the resilience variations \"(i) ... (ii) ... (iii)\"."
+ },
+ "total": 14
+}

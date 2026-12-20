@@ -1,0 +1,827 @@
+{
+ "rows": [
+  {
+   "run": "T3R3",
+   "case": 1,
+   "arm": "E",
+   "rater": "O",
+   "model": "claude-opus-5-5",
+   "sc": [
+    2,
+    1,
+    2,
+    1,
+    2,
+    2,
+    1,
+    2,
+    1
+   ],
+   "tot": 14
+  },
+  {
+   "run": "T3R3",
+   "case": 1,
+   "arm": "E",
+   "rater": "F",
+   "model": "claude-fable-5-2",
+   "sc": [
+    2,
+    1,
+    2,
+    1,
+    2,
+    2,
+    1,
+    2,
+    1
+   ],
+   "tot": 14
+  },
+  {
+   "run": "J8R6",
+   "case": 1,
+   "arm": "B",
+   "rater": "O",
+   "model": "claude-opus-5-5",
+   "sc": [
+    2,
+    1,
+    2,
+    1,
+    2,
+    2,
+    1,
+    2,
+    1
+   ],
+   "tot": 14
+  },
+  {
+   "run": "J8R6",
+   "case": 1,
+   "arm": "B",
+   "rater": "F",
+   "model": "claude-fable-5-2",
+   "sc": [
+    1,
+    1,
+    2,
+    1,
+    1,
+    2,
+    1,
+    1,
+    2
+   ],
+   "tot": 12
+  },
+  {
+   "run": "H7T2",
+   "case": 2,
+   "arm": "E",
+   "rater": "O",
+   "model": "claude-opus-5-5",
+   "sc": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "tot": 17
+  },
+  {
+   "run": "H7T2",
+   "case": 2,
+   "arm": "E",
+   "rater": "F",
+   "model": "claude-fable-5-2",
+   "sc": [
+    2,
+    1,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "tot": 16
+  },
+  {
+   "run": "T4R2",
+   "case": 2,
+   "arm": "B",
+   "rater": "O",
+   "model": "claude-opus-5-5",
+   "sc": [
+    1,
+    1,
+    2,
+    1,
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "tot": 14
+  },
+  {
+   "run": "T4R2",
+   "case": 2,
+   "arm": "B",
+   "rater": "F",
+   "model": "claude-fable-5-2",
+   "sc": [
+    1,
+    1,
+    2,
+    2,
+    1,
+    2,
+    2,
+    2,
+    2
+   ],
+   "tot": 15
+  },
+  {
+   "run": "X6H4",
+   "case": 3,
+   "arm": "E",
+   "rater": "O",
+   "model": "claude-opus-5-5",
+   "sc": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1,
+    1
+   ],
+   "tot": 16
+  },
+  {
+   "run": "X6H4",
+   "case": 3,
+   "arm": "E",
+   "rater": "F",
+   "model": "claude-fable-5-2",
+   "sc": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1,
+    1
+   ],
+   "tot": 16
+  },
+  {
+   "run": "X9R6",
+   "case": 3,
+   "arm": "B",
+   "rater": "O",
+   "model": "claude-opus-5-5",
+   "sc": [
+    2,
+    1,
+    2,
+    1,
+    2,
+    2,
+    1,
+    2,
+    2
+   ],
+   "tot": 15
+  },
+  {
+   "run": "X9R6",
+   "case": 3,
+   "arm": "B",
+   "rater": "F",
+   "model": "claude-fable-5-2",
+   "sc": [
+    2,
+    1,
+    2,
+    1,
+    2,
+    2,
+    1,
+    1,
+    2
+   ],
+   "tot": 14
+  },
+  {
+   "run": "H4P3",
+   "case": 4,
+   "arm": "E",
+   "rater": "O",
+   "model": "claude-opus-5-5",
+   "sc": [
+    2,
+    1,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "tot": 16
+  },
+  {
+   "run": "H4P3",
+   "case": 4,
+   "arm": "E",
+   "rater": "F",
+   "model": "claude-fable-5-2",
+   "sc": [
+    2,
+    1,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "tot": 17
+  },
+  {
+   "run": "H3X5",
+   "case": 4,
+   "arm": "B",
+   "rater": "O",
+   "model": "claude-opus-5-5",
+   "sc": [
+    2,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2,
+    2,
+    2
+   ],
+   "tot": 14
+  },
+  {
+   "run": "H3X5",
+   "case": 4,
+   "arm": "B",
+   "rater": "F",
+   "model": "claude-fable-5-2",
+   "sc": [
+    2,
+    1,
+    2,
+    1,
+    1,
+    2,
+    2,
+    2,
+    2
+   ],
+   "tot": 15
+  },
+  {
+   "run": "H4A2",
+   "case": 5,
+   "arm": "E",
+   "rater": "O",
+   "model": "claude-opus-5-5",
+   "sc": [
+    2,
+    2,
+    2,
+    1,
+    2,
+    2,
+    1,
+    2,
+    2
+   ],
+   "tot": 16
+  },
+  {
+   "run": "H4A2",
+   "case": 5,
+   "arm": "E",
+   "rater": "F",
+   "model": "Claude Fable 5.2 (claude-fable-5-2)",
+   "sc": [
+    2,
+    1,
+    2,
+    2,
+    2,
+    2,
+    1,
+    2,
+    2
+   ],
+   "tot": 16
+  },
+  {
+   "run": "I9C5",
+   "case": 5,
+   "arm": "B",
+   "rater": "O",
+   "model": "claude-opus-5-5",
+   "sc": [
+    1,
+    1,
+    1,
+    1,
+    2,
+    2,
+    1,
+    2,
+    2
+   ],
+   "tot": 13
+  },
+  {
+   "run": "I9C5",
+   "case": 5,
+   "arm": "B",
+   "rater": "F",
+   "model": "claude-fable-5-2",
+   "sc": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    2,
+    2
+   ],
+   "tot": 12
+  },
+  {
+   "run": "B4I2",
+   "case": 6,
+   "arm": "E",
+   "rater": "O",
+   "model": "claude-opus-5-5",
+   "sc": [
+    2,
+    1,
+    2,
+    2,
+    2,
+    2,
+    1,
+    2,
+    1
+   ],
+   "tot": 15
+  },
+  {
+   "run": "B4I2",
+   "case": 6,
+   "arm": "E",
+   "rater": "F",
+   "model": "claude-fable-5-2 (Claude Fable 5.2)",
+   "sc": [
+    2,
+    1,
+    2,
+    2,
+    2,
+    2,
+    1,
+    1,
+    1
+   ],
+   "tot": 14
+  },
+  {
+   "run": "L6G7",
+   "case": 6,
+   "arm": "B",
+   "rater": "O",
+   "model": "claude-opus-5-5",
+   "sc": [
+    1,
+    1,
+    2,
+    1,
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "tot": 14
+  },
+  {
+   "run": "L6G7",
+   "case": 6,
+   "arm": "B",
+   "rater": "F",
+   "model": "claude-fable-5-2",
+   "sc": [
+    1,
+    1,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "tot": 15
+  },
+  {
+   "run": "E9Z2",
+   "case": 7,
+   "arm": "E",
+   "rater": "O",
+   "model": "claude-opus-5-5",
+   "sc": [
+    2,
+    1,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "tot": 16
+  },
+  {
+   "run": "E9Z2",
+   "case": 7,
+   "arm": "E",
+   "rater": "F",
+   "model": "Claude Fable 5.2 (claude-fable-5-2)",
+   "sc": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "tot": 17
+  },
+  {
+   "run": "R9X5",
+   "case": 7,
+   "arm": "B",
+   "rater": "O",
+   "model": "claude-opus-5-5",
+   "sc": [
+    2,
+    1,
+    2,
+    1,
+    1,
+    2,
+    2,
+    1,
+    1
+   ],
+   "tot": 13
+  },
+  {
+   "run": "R9X5",
+   "case": 7,
+   "arm": "B",
+   "rater": "F",
+   "model": "claude-fable-5-2",
+   "sc": [
+    2,
+    1,
+    2,
+    1,
+    1,
+    2,
+    2,
+    2,
+    1
+   ],
+   "tot": 14
+  },
+  {
+   "run": "Y9D3",
+   "case": 8,
+   "arm": "E",
+   "rater": "O",
+   "model": "claude-opus-5-5",
+   "sc": [
+    2,
+    1,
+    2,
+    2,
+    2,
+    2,
+    1,
+    2,
+    1
+   ],
+   "tot": 15
+  },
+  {
+   "run": "Y9D3",
+   "case": 8,
+   "arm": "E",
+   "rater": "F",
+   "model": "claude-fable-5-2 (Claude Fable 5.2)",
+   "sc": [
+    2,
+    1,
+    2,
+    2,
+    2,
+    2,
+    1,
+    2,
+    1
+   ],
+   "tot": 15
+  },
+  {
+   "run": "J3F9",
+   "case": 8,
+   "arm": "B",
+   "rater": "O",
+   "model": "claude-opus-5-5",
+   "sc": [
+    2,
+    1,
+    2,
+    2,
+    1,
+    2,
+    1,
+    1,
+    2
+   ],
+   "tot": 14
+  },
+  {
+   "run": "J3F9",
+   "case": 8,
+   "arm": "B",
+   "rater": "F",
+   "model": "claude-fable-5-2",
+   "sc": [
+    1,
+    1,
+    2,
+    2,
+    1,
+    2,
+    1,
+    1,
+    2
+   ],
+   "tot": 13
+  },
+  {
+   "run": "I6O2",
+   "case": 9,
+   "arm": "E",
+   "rater": "O",
+   "model": "claude-opus-5-5",
+   "sc": [
+    2,
+    1,
+    2,
+    1,
+    2,
+    2,
+    2,
+    2,
+    1
+   ],
+   "tot": 15
+  },
+  {
+   "run": "I6O2",
+   "case": 9,
+   "arm": "E",
+   "rater": "F",
+   "model": "claude-fable-5-2",
+   "sc": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    1,
+    2,
+    1,
+    1
+   ],
+   "tot": 15
+  },
+  {
+   "run": "H8E7",
+   "case": 9,
+   "arm": "B",
+   "rater": "O",
+   "model": "claude-opus-5-5",
+   "sc": [
+    1,
+    1,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "tot": 16
+  },
+  {
+   "run": "H8E7",
+   "case": 9,
+   "arm": "B",
+   "rater": "F",
+   "model": "claude-fable-5-2",
+   "sc": [
+    1,
+    1,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "tot": 16
+  },
+  {
+   "run": "M4L3",
+   "case": 10,
+   "arm": "E",
+   "rater": "O",
+   "model": "claude-opus-5-5",
+   "sc": [
+    2,
+    1,
+    2,
+    2,
+    2,
+    2,
+    1,
+    2,
+    1
+   ],
+   "tot": 15
+  },
+  {
+   "run": "M4L3",
+   "case": 10,
+   "arm": "E",
+   "rater": "F",
+   "model": "claude-fable-5-2",
+   "sc": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1,
+    2,
+    1
+   ],
+   "tot": 16
+  },
+  {
+   "run": "R4L4",
+   "case": 10,
+   "arm": "B",
+   "rater": "O",
+   "model": "claude-opus-5-5",
+   "sc": [
+    2,
+    1,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "tot": 17
+  },
+  {
+   "run": "R4L4",
+   "case": 10,
+   "arm": "B",
+   "rater": "F",
+   "model": "claude-fable-5-2",
+   "sc": [
+    2,
+    1,
+    2,
+    2,
+    1,
+    2,
+    2,
+    2,
+    2
+   ],
+   "tot": 16
+  }
+ ],
+ "summary": {
+  "E": {
+   "mean": 15.55,
+   "pct": 86.38888888888889,
+   "per_std": [
+    2,
+    1.35,
+    2,
+    1.8,
+    2,
+    1.95,
+    1.5,
+    1.8,
+    1.15
+   ],
+   "byrater": {
+    "O": 15.5,
+    "F": 15.6
+   }
+  },
+  "B": {
+   "mean": 14.3,
+   "pct": 79.44444444444444,
+   "per_std": [
+    1.5,
+    1,
+    1.85,
+    1.4,
+    1.5,
+    2,
+    1.6,
+    1.75,
+    1.7
+   ],
+   "byrater": {
+    "O": 14.4,
+    "F": 14.2
+   }
+  }
+ },
+ "diffs": [
+  1,
+  2.0,
+  1.5,
+  2.0,
+  3.5,
+  0.0,
+  3.0,
+  1.5,
+  -1,
+  -1.0
+ ],
+ "agreement": [
+  18,
+  15,
+  19,
+  16,
+  16,
+  19,
+  20,
+  15,
+  17
+ ]
+}

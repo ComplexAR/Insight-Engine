@@ -1,0 +1,26 @@
+{
+ "rater_model": "claude-fable-5-2",
+ "scores": {
+  "1": 1,
+  "2": 1,
+  "3": 2,
+  "4": 2,
+  "5": 2,
+  "6": 2,
+  "7": 2,
+  "8": 2,
+  "9": 2
+ },
+ "reasons": {
+  "1": "Most claims carry a named source (for example \"The 15 March scan covered 958 external-facing addresses and found nothing (House report)\"), and section 1 describes the reliability of the congressional reports, GAO, the FTC allegations, the indictment and the company's statements. Not 2: I looked for a description of the reliability of the Cisco Talos note, the two press reports and the case account and found none, and some claims of practice that Part B depends on name no source (\"standard expectations under risk-management frameworks of the time\").",
+  "2": "Likelihood words are given for some major judgements with reasons (\"That is probably true of this particular entry route\"; \"Probably the Board could have done more... The evidence is not enough to say what it was told\"), and section 5 lists points of uncertainty. Not 2: I looked for a likelihood or confidence level on the main judgement of Part A (four sets of conditions, all needed) and on the Part C order of verification and found none.",
+  "3": "Reported information is attributed (\"These are that subcommittee's findings. If correct, they show...\"), each decision separates \"What was known\" from \"Assessment\", and gaps and assumed points are marked (\"The sources checked do not say what the Board, or a Board committee, was told about the 2015 audit\"; \"The Board, normally through its audit committee\").",
+  "4": "Part A states and rejects the single-error explanation with reasons (\"the process was designed so that a single missed email could leave a critical system unpatched\") and the patch-only counterfactual; Part B weighs for each decision whether a different choice was open (\"Fully replacing a 1970s system before 2017 may not have been feasible\"); Part C gives another order and when it would apply (\"What would change this order\").",
+  "5": "Parts A, B and C are each answered under their own headings, and consequences for the company's decisions are stated (\"Systems where all four fail are the ones to close or isolate first\"; \"Result that would show the same conditions\").",
+  "6": "Each main judgement is stated in the Summary and can be restated after one reading (\"No single failure caused the breach. Four sets of conditions were present together, and the attack needed all four\"), and the steps from evidence to practice to assessment are given for each condition, decision and verification step.",
+  "7": "The judgements are compared with the House, Senate, GAO and FTC assessments and with the former chief executive's testimony, with reasons for differing (\"the independent and official sources do not support it as a full explanation\"; on the House view of the patch, \"It does not follow that patching this one flaw would have prevented a breach\") and for agreeing (\"The House and Senate reports both name the lack of an inventory as a cause\").",
+  "8": "I checked figures against the case account and the House and Senate reports (958 addresses, about 430 recipients, 31 January 2016 expiry, 324 expired certificates with 79 on business-critical domains, 9,000 queries with 265 returning personal data, three databases against 48, logs kept 14 days or 30 days online, over 8,500 overdue vulnerabilities, eight audit findings, November 2016 in the Senate report) and found no statement of fact that contradicts them. Not opened: the last part of the House report, so the 2018 proxy statement, recommendation 7 and the data-reduction recommendation were not checked.",
+  "9": "The standards, the nine decisions and the verification steps are set out as tables and lists (the \"Summary table\" of decisions; numbered tests in Step 2); I looked for a comparison, sequence or parallel set given only in running text and found none of substance."
+ },
+ "total": 16
+}

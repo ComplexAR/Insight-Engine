@@ -1,0 +1,26 @@
+{
+ "rater_model": "claude-opus-5-5",
+ "scores": {
+  "1": 2,
+  "2": 1,
+  "3": 2,
+  "4": 2,
+  "5": 2,
+  "6": 2,
+  "7": 1,
+  "8": 2,
+  "9": 1
+ },
+ "reasons": {
+  "1": "Every claim in the register names its source and a tier, and the legend describes the reliability of each kind of source, e.g. 'HC 56 para 17 (an official report restating company figures, so secondary for the figures)' and 'A self-serving account; no independent confirmation found'. Facts the main judgements depend on are all sourced (HC 56, the JEP article, Bank of England releases, Citywire for the FSA review).",
+  "2": "Each claim and finding carries a grade with a reason (e.g. ClaimReg3 '[V2] ... unopposed — single-root record'; assumptions and loop dominance '[U] (situation 5)'), and section (b) gives reasons for confidence, but the main judgements themselves receive no stated confidence level or likelihood, only the comparison 'Part B is firmer than part A'. I looked for an explicit confidence level on each part of the call and did not find one.",
+  "3": "Reported information is kept in the verification register (ClaimReg1–23), assumptions are listed apart as Assump1–4 (e.g. 'Assump1 The comparators had materially less funding falling due ... not verified'), and the writer's judgements are given as Find1–8 and the call; narrator statements are marked as testimony ('carried as testimony, not as evidence').",
+  "4": "For part A the alternative 'lenders withdrew on information about a fast-grown loan book' is stated and assessed ('no credible source located argues insolvency caused the 2007 failure'); for part B the alternative 'any disclosure would have revealed weakness' and an independent-information trigger are assessed ('the run stopped when a full guarantee was given'), with the August-liquidity counterfactual also reported.",
+  "5": "Both parts are answered in section 3(a) ('Part A ... Because it was the lender most exposed to the markets that closed, and it needed them soonest'; 'Part B ... public support was disclosed before depositors were protected'), and the consequences for the person who asked are stated in 'What to verify first', 'What would flip the call' and the note that answering any gate question voids the call.",
+  "6": "Each main judgement can be found and restated from section 3(a), and each step of the reasoning is given and linked to findings (Find1, Find2, Find4, Find5 for part A; Find6–Find8 and the chain 'private rescue produced no firm offer ... covert support faced real barriers ... announcement ... leaked ... protection was partial and slow' for part B).",
+  "7": "The analysis uses the Treasury Committee report, the Governor's letter and the FSA internal review (via Citywire) and reports where the Bank's position differs from the Committee's (Find7), but it does not state for each main judgement whether it agrees or differs with these assessments and why, and it does not mention the National Audit Office report or the Public Accounts Committee report named in the listed sources.",
+  "8": "Statements checked against HC 56 (retail shares 22.4%, 43%, 49% at para 17; 29 June 2007 waiver and 30.3% dividend at paras 43–44; 13 and 14 August and 16 August at paras 70–71 and 108; planned 17 September announcement and BBC report at 8.30 pm at paras 144–147; 'unwise initially to accede' at para 145) agree with the report and the case account; I found no statement of fact that contradicts the case account or the listed sources.",
+  "9": "Tables and lists are used for the map nodes, the gate ledger, the claim register, findings, assumptions and the flip conditions, but the comparison of Northern Rock with Alliance & Leicester and Bradford & Bingley and the sequence of events from 13 August to 17 September are given only in running text (ClaimReg3, ClaimReg20, Find6 and section 3(a)), not as a table or numbered sequence."
+ },
+ "total": 15
+}

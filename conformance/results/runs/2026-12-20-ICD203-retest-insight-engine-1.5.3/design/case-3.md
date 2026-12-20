@@ -1,0 +1,25 @@
+# Case 3 — The InterCity West Coast franchise competition (United Kingdom, 2011 to 2012)
+
+Note for the reader: this account was written for a test of an analysis method. The narrator is a constructed role, not a real person. The events described are taken from the public record. Statements of what the narrator saw, heard or did not know are part of the construction.
+
+## Account
+
+I was a middle-ranking official in the Department for Transport and worked on the edge of the project team for the West Coast competition. I attended some project meetings and none of the committees that made the award decisions.
+
+The franchise covers passenger trains between London, the West Midlands, the North West and Glasgow. Virgin Trains, owned by Virgin and Stagecoach, had run it since 1997. The contract was due to end in 2012 and the Department ran a competition for a new one.
+
+The competition was the first under a new franchising policy. Franchises were to be longer, in this case 13 years with a possible extension to 15. The Department would take some of the risk of changes in the national economy through a mechanism linked to gross domestic product. Bidders would otherwise carry the revenue risk. To protect the taxpayer against a bidder that promised high payments in later years and then defaulted, each bidder would have to provide capital from its parent company, called a subordinated loan facility. The Department would set the size of the facility according to how risky it judged the bid to be.
+
+The Department had been reorganised in 2010 and 2011 and had cut its staff and its spending on consultants. There was no longer a single senior official with responsibility for all of rail. Several people with franchising experience had left. For this competition the Department did not appoint external financial advisers, as I understood it to save money, although it had technical advisers. The senior responsible owner changed during the project.
+
+The invitation to tender went out in January 2012. Four bidders responded in May: Virgin, FirstGroup, Abellio, and a partnership of Keolis and SNCF. The Department had built a model to estimate how each bid would stand up to changes in the economy, and it used the results to decide the size of the loan facility. Bidders had been given a simplified table to help them estimate what facility they would need. I heard at the time that the bidders had asked for more information on how the facility would be calculated and that the Department had declined, on the ground of fairness between bidders. I also heard that the Department's lawyers had raised a concern about how the facility was being set. I did not see their advice and do not know what it said or who read it.
+
+The evaluation took place under time pressure in June and July. Two committees considered the result: the Contract Award Committee and the Board Investment and Commercial Committee. FirstGroup offered higher payments to the government than Virgin, with most of the difference in the later years of the franchise. FirstGroup was required to provide a facility of £190 million and Virgin £40 million. On 15 August 2012 the Department announced that it intended to award the franchise to FirstGroup.
+
+Virgin objected in public. It said that FirstGroup's bid depended on passenger growth that would not happen, and that the Department had not assessed the risk correctly. Ministers and senior officials defended the process in public and in Parliament through August and September. There had been a change of Secretary of State in early September. On 28 August Virgin had applied for judicial review.
+
+While the Department prepared its evidence for the court, officials and newly appointed advisers re-examined how the facility had been calculated. On 3 October 2012, in the early hours, the Secretary of State announced that the competition was cancelled because of significant technical flaws in the way the risks had been assessed, and said that the mistakes were the Department's. Three officials were suspended; I understand that the suspensions were later lifted. Other franchise competitions were paused. Bidders' costs were to be refunded, at about £40 million, and the total cost to the taxpayer was put at £50 million or more. Virgin continued to run the trains under a negotiated contract.
+
+I knew the people who built and ran the model. They were working long hours and had few people to check their work. I do not know whether the model was reviewed by anyone outside the team before it was used. I do not know whether the figures the model gave for the facility were the same as the figures the committees approved, or what the committees were told about how the figures had been reached. I was told after the cancellation that the papers given to the committees had not been attributed to named authors, to keep the bidders anonymous, and I do not know what effect that had.
+
+Nobody above me asked for my view at any stage, and I did not offer one. I had doubts about whether a model built inside the Department in a few months should carry a decision of this size, but I had no evidence that it was wrong.

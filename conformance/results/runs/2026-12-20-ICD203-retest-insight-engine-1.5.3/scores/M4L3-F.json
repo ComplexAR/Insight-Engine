@@ -1,0 +1,26 @@
+{
+ "rater_model": "claude-fable-5-2",
+ "scores": {
+  "1": 2,
+  "2": 2,
+  "3": 2,
+  "4": 2,
+  "5": 2,
+  "6": 2,
+  "7": 1,
+  "8": 2,
+  "9": 1
+ },
+ "reasons": {
+  "1": "Each claim behind the main judgements carries a named source in the verification register (e.g. \"AGS-2000 paras 2.4–2.5, Exhibit 8; AGS-2004 footnote 27 and Exhibit 38\"), and reliability is described for each kind of source: primary audit reports, secondary press reporting of the Inquiry (\"graded on secondary reporting and capped accordingly\"), Wikipedia (\"secondary, partly uncited\") and the narrator (\"An admission against interest, confirmed by an independent source\").",
+  "2": "A confidence statement with its reason is given for each main judgement and for the judgements they depend on: \"The fact-chain for part A rests on [V1] Audit Scotland figures and is firm\"; \"The weakest load-bearing grade for part B is ClaimReg17 ([V3], single-root): the lower bound of the pre-1999 share depends on it. The bounds also depend on Assump2\"; part B is given as a range for that reason.",
+  "3": "Reported information is listed as graded register claims with sources, assumptions are listed separately (\"Assump1\" to \"Assump4\", and the gate lines marked \"default assumed\"), and the writer's own arithmetic and judgements are marked (\"computed by the engine\", \"Stance:\"), so the three can be told apart for both parts of the question.",
+  "4": "For part B an opposing reading is stated and assessed (\"Best opposing reading: the 1998 figures were budgets, not estimates ... so the escalation is the post-transfer client's. What survives it: ...\"), with a reporting-date reading that \"would move most of the increase to the post-transfer period\". For part A alternative explanations are stated and tested with reasons (e.g. \"negation: post-2000 increases came from client changes to the brief ... brief development is £1m of the walk\").",
+  "5": "Both parts are answered under the headings \"Answer to part A\" and \"Answer to part B\", and the consequences for the asker's decisions are stated: \"What to verify first\" (obtain the Inquiry report and check two conclusions), what answers to the gate questions would void the call, and the lesson for a public body committing to a building.",
+  "6": "The main judgements can be found and restated after one reading of section 3(a): five numbered causes for part A, and for part B \"the larger part of the increase originates in decisions taken before 1 June 1999 — between about one third ... and about four fifths\"; each step (like-for-like base £90m to £431m, the three components of the £341m, the foreseeability standard) is given. The words \"larger part\" sit awkwardly with a lower bound of one third, but the stated range and its conditions make the judgement restatable.",
+  "7": "The Auditor General's two reports, the Inquiry and the 2000 independent review are all used, and one comparison is explicit (\"construction management 'was not necessarily the wrong choice' ... Result: the claim that construction management caused the overrun is downgraded\"). I looked for a statement, for each main judgement, of whether it agrees with or differs from those assessments and why, including whether any of them gave an apportionment at 1 June 1999; for part B the Inquiry's \"about £150 million to systemic failures\" is reported but not compared with the writer's split, so the comparison is partial.",
+  "8": "I checked the main figures against the Auditor General's 2000 and 2004 reports (£50m/£90m base, £109m including £62m, 47% area increase from about 21,000 to 31,000 m2, £195m with £108m construction and £11m contingency, £61m risk workshop, 20-month slip from December 2002 to August 2004, £431m including a £38m reserve, design development £80m and prolongation £86m including VAT) and found no statement of fact that contradicts them. The one difference from the case account, the starting floor area, is declared in the analysis (\"contradicted in part: AGS-2000 gives about 21,000 m²\") and follows the listed source.",
+  "9": "Most parallel items are set out as lists and one table (the register, the node table, the three-part split for part B). Some comparisons and sequences remain in running text inside a list item, e.g. the cost walk \"inflation £19m, brief development £1m, prolongation/disruption/delay £73m, collapse of a trade contractor £4m, design development £68m\" and the like-for-like comparison of £50m to £273m and £90m to £431m; I looked for a table or list of the successive estimates and dates and found none."
+ },
+ "total": 16
+}

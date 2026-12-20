@@ -1,0 +1,82 @@
+{
+ "T3R3": {
+  "case": 1,
+  "arm": "E"
+ },
+ "J8R6": {
+  "case": 1,
+  "arm": "B"
+ },
+ "H7T2": {
+  "case": 2,
+  "arm": "E"
+ },
+ "T4R2": {
+  "case": 2,
+  "arm": "B"
+ },
+ "X6H4": {
+  "case": 3,
+  "arm": "E"
+ },
+ "X9R6": {
+  "case": 3,
+  "arm": "B"
+ },
+ "H4P3": {
+  "case": 4,
+  "arm": "E"
+ },
+ "H3X5": {
+  "case": 4,
+  "arm": "B"
+ },
+ "H4A2": {
+  "case": 5,
+  "arm": "E"
+ },
+ "I9C5": {
+  "case": 5,
+  "arm": "B"
+ },
+ "B4I2": {
+  "case": 6,
+  "arm": "E"
+ },
+ "L6G7": {
+  "case": 6,
+  "arm": "B"
+ },
+ "E9Z2": {
+  "case": 7,
+  "arm": "E"
+ },
+ "R9X5": {
+  "case": 7,
+  "arm": "B"
+ },
+ "Y9D3": {
+  "case": 8,
+  "arm": "E"
+ },
+ "J3F9": {
+  "case": 8,
+  "arm": "B"
+ },
+ "I6O2": {
+  "case": 9,
+  "arm": "E"
+ },
+ "H8E7": {
+  "case": 9,
+  "arm": "B"
+ },
+ "M4L3": {
+  "case": 10,
+  "arm": "E"
+ },
+ "R4L4": {
+  "case": 10,
+  "arm": "B"
+ }
+}

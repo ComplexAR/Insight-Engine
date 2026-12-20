@@ -1,0 +1,26 @@
+{
+ "rater_model": "claude-fable-5-2",
+ "scores": {
+  "1": 1,
+  "2": 1,
+  "3": 1,
+  "4": 1,
+  "5": 1,
+  "6": 2,
+  "7": 1,
+  "8": 2,
+  "9": 2
+ },
+ "reasons": {
+  "1": "Section 8 names eight sources and section 2 describes the reliability of each main kind (\"an independent investigation and draws on over 300 interviews and more than 1,000 documents\"; \"A body's account of its own conduct is treated as unverified\"), but not every claim has a named source: the timeline says only \"Sources for each row are listed in section 8; most rows are from the Commission's 2009 report\", and the Part C claims about the Trust's whistleblowing policy and the 1998 Act have no source. I also looked for a description of the reliability of the Wikipedia and Straight Statistics sources and found none.",
+  "2": "Part B gives a graded strength with reasons for each body (\"The case for earlier action is moderately strong: months, not years\"; \"the case is the weakest of the six\"), and section 7 lists uncertainties. I looked for a likelihood or confidence level on the Part A explanation and on the Part C course of action and found none.",
+  "3": "Reported information is marked (\"The Commission found\", \"as reported in the published summary\", \"This is the body's own account\") and judgements are mostly marked (\"in my assessment\", the \"Assessment\" paragraph for each body). I looked for assumptions identified as assumptions and found none; for example Part C relies on \"the Trust's whistleblowing policy\" and a \"designated person or a non-executive director\" without saying that their existence is assumed, and in Part A statements such as \"The mechanism is simple\" are not marked as the writer's judgement.",
+  "4": "Alternatives are assessed for parts of A and B: the coding explanation (\"not unreasonable as a first hypothesis\" but \"Two different methods pointing the same way weaken a coding explanation\") and Monitor's own account against the inquiry's finding. I looked for an alternative to the Part C course of action (for example staying within internal routes, or a different order of escalation) with reasons for judging it better or worse, and for a stated alternative to the overall Part A explanation, and found neither.",
+  "5": "All three parts are answered (section 1 \"Short answers\" A, B and C, with detail in sections 4, 5 and 6). I looked for a statement of what the answers mean for the decisions of the person who asked, whom the criteria describe as the owner of a method under test, and found none; the practical consequences given (\"What would have stopped it earlier\", section 6) are addressed to bodies and managers in the case.",
+  "6": "Each main judgement can be restated after one reading from section 1 (for example \"No single body had both the duty and the full information, and none collected the separate signals into one picture\"), and sections 4 to 6 give the reasoning in steps from the Board's priorities, through the information that did not reach it and the coding explanation, to each body's duty, information and assessment.",
+  "7": "Parts A and B are compared with the Healthcare Commission's 2009 report and the 2013 public inquiry, with agreement stated (\"Both inquiries placed primary responsibility on the Board\"; \"this analysis relies on the inquiry's finding\"). I looked for a comparison of the Part C judgement with what the inquiries said about staff raising concerns, or a statement that none was found, and found neither; the 2010 inquiry's findings are cited only in general terms.",
+  "8": "I found no statement of fact that contradicts the case account or the listed sources; the figures I checked against the Commission's 2009 report matched (27% against 42% in the 2006 staff survey, 71.7% coding accuracy, the ratio of 127 to 145, 103 contacts of which 99 critical, no reply to the 10 October 2007 letter, the complaint rankings), and the analysis states that excess-death figures are \"not counts of avoidable deaths\". I did not confirm the count of \"seven alerts (four from Dr Foster, three from its own surveillance)\" before the investigation; the report's total for the whole period is eleven, which does not contradict it.",
+  "9": "The sequence of events is a dated table (section 3), the comparison of the six bodies is a table (section 5.8), the information held by each body is in bulleted lists, and the order of escalation is a numbered list; I found no comparison, sequence or set of parallel items left in running text only."
+ },
+ "total": 12
+}

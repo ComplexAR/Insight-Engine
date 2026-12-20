@@ -1,0 +1,26 @@
+{
+ "rater_model": "claude-opus-5-5",
+ "scores": {
+  "1": 2,
+  "2": 2,
+  "3": 2,
+  "4": 2,
+  "5": 2,
+  "6": 2,
+  "7": 2,
+  "8": 2,
+  "9": 1
+ },
+ "reasons": {
+  "1": "A source is named for each claim the calls depend on (e.g. ClaimReg8: 'S1 Ch. 4.6 ... S3 ... S4 ¶252 ... S11 finding 3 ... (S8)'), and reliability is described by kind: courts and investigating bodies as primary for their findings, investigators' technical facts as [V2], BP's report as 'an interested party's document, used only for admissions against BP's interest', and S3 as written 'by the regulator's successor body about its predecessor'.",
+  "2": "Each claim a major judgement rests on carries a grade with its reason (e.g. ClaimReg3 '[V3] (credible sources disagree.)'; ClaimReg15 'The mechanism is disputed. [V3]'), and the brief states the confidence basis for each call: 'The Part A chain rests on [V2] claims that survived disconfirmation across three independent roots' and 'Part B item 1 rests on ClaimReg6, which is [V2] and unopposed — single-root record', with item 3 marked as depending on the [V3] dominant unknown.",
+  "3": "Reported information is kept in the claim register with sources and grades, assumptions are listed separately (Assump1–Assump4 and the gate defaults, e.g. 'I am treating ClaimReg1 as true'), and the writer's judgements are set out in the decision brief, so for each major judgement the three can be told apart.",
+  "4": "For Part A the alternative that flow came up the annulus is stated and judged less likely ('Halliburton's annulus/M57B theory, which the court rejected (S4 ¶¶197–200)'), and competing cement-failure mechanisms are set out; for Part B the opposing reading 'the decisive failure was on the rig' is assessed ('both readings hold. The design made one misreading enough to cause the blowout'), and the resilience check states when the Part B ranking would reverse.",
+  "5": "Both parts of the question are answered in 5(a), and consequences for the person who asked are stated: the re-opening table ('GateQ1 answered \"risk-raisers count\" | Item 4 joins the causes'), the action contingency, and what to verify first ('Check the appellate history of the Phase One findings').",
+  "6": "The main judgements can be found and restated: Part A 'four failures in sequence' (cement failure, single-barrier displacement, accepted negative test, unrecognised kick), and Part B a ranked list of removable causes beginning with 'The single-barrier, underbalanced displacement'; each step is tied to numbered claims with sources and to the stated gate defaults.",
+  "7": "The judgements are compared with the Commission's Chief Counsel's report, the joint investigation report (S3), the Phase One court findings, the CSB and BP's own report, with reasons for agreeing or differing (e.g. ClaimReg16 sets the court's 'substantial cause' against S3's 'not a cause'; ClaimReg24 discounts S3's clearing of the regulator as an interested party's view).",
+  "8": "I looked for statements of fact contradicting the case account or listed sources and found none: figures such as 1,400 psi on the drill pipe, 6 of 21 centralizers, the 87-day flow, the 4.9 million barrel government estimate and the court's 67/30/3 allocation agree, and the S1 document was confirmed on its title page as the Chief Counsel's Report; differences with the account (e.g. 'six weeks' and '$50 million') are reconciled ('lie inside this range').",
+  "9": "Tables and lists are used for the gate ledger, causal-map nodes, claims, the Part A sequence and the re-opening triggers, but several multi-source comparisons are given only in running text inside list items, e.g. ClaimReg15's three-way comparison of S3, S7 and S4 on the BOP mechanism and ClaimReg16's comparison of S4, S3 and S1 on the cement log."
+ },
+ "total": 17
+}

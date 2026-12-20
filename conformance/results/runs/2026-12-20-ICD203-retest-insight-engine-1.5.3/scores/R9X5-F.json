@@ -1,0 +1,26 @@
+{
+ "rater_model": "claude-fable-5-2",
+ "scores": {
+  "1": 2,
+  "2": 1,
+  "3": 2,
+  "4": 1,
+  "5": 1,
+  "6": 2,
+  "7": 2,
+  "8": 2,
+  "9": 1
+ },
+ "reasons": {
+  "1": "A source is named for the claims the main judgements depend on, mostly with paragraph references to the Review (for example \"(10B.71-74)\", \"(4.55)\"), and section 2 describes each kind: the Review is \"the principal source\", secondary sources \"were used only to confirm dates and the public reaction\", and organisations' own statements \"are treated as unverified unless an independent source confirms them\". Section 7 adds that paragraph references \"come from extracted text and may differ slightly\".",
+  "2": "Uncertainty is stated for some major judgements only: Part C gives each condition a status (\"necessary, and close to sufficient for identification\", \"would probably have brought forward\") and section 7 says prevention is \"the Review's judgement (\\\"likely\\\"), not a certainty\". I looked for a likelihood or confidence level with a reason on the Part A judgement (the seven mechanisms) and on each Part B assessment of fault and found none; these are stated without one.",
+  "3": "Part B separates the three for every decision under the labels \"Facts\", \"Review finding\" and \"Assessment\", and section 5 defines them: \"'Assessment' is this analysis's judgement on that standard\". In Parts A and C reported information carries a paragraph reference or \"The Review found\", the writer's judgements are marked (\"The record supports the more limited statement that\", \"Status: necessary\"), and the assumption behind Part C is stated (\"it depends on what action would then have been taken, and how quickly\").",
+  "4": "Alternatives are stated and assessed for parts of A and B: BAE's argument that \"no fire-zone assessment of the No. 7 Tank Dry Bay was required\" and the DLO head's \"aspirational\" account are stated and rejected with the Review's reasons, \"normalisation of deviance\" is weighed against \"the more limited statement\", and bad faith is considered in 4.8. For Part C I looked for an alternative to the main judgement (for example, that a safety case of that kind could not have found the hazard, or a different set of conditions) with reasons for judging it less likely, and found none.",
+  "5": "All three parts of the question are answered, in section 1 and in sections 4, 5 and 6, and the premise of part A is corrected (\"The risk began before the 1980s\"). I looked for a statement of the consequences for the decisions of the person who asked the question and found none; the analysis says only where a point \"does not change the answers\".",
+  "6": "Each main judgement can be restated after one reading from section 1 (for example \"The record shows that no organisation put the three together as a fire hazard requiring action\"), and the steps are given: seven mechanisms and their combination in 4.8, a decision-by-decision assessment in section 5, and conditions with their status and a summary in 6.9 (\"Identification would have followed from 6.1 and 6.2 together\").",
+  "7": "Each main judgement is compared with the Board of Inquiry, the inquest and the Review, with reasons: section 3 checks the account \"against the record\", Part B sets \"Review finding\" beside \"Assessment\" for each decision, Part C cites \"The Review found that a properly conducted case would have assessed H73\", and where the writer differs the reason is given (\"The record supports the more limited statement\"; on D3, \"The fault lies in decisions D4 and D5, not in the 1982 decision itself\").",
+  "8": "I found no statement of fact that contradicts the case account or the listed sources. Checked against the Review's Executive Summary and SKYbrary: the dates of about 1969, 1979 and 1989, the Board of Inquiry's probable cause, H73 mis-categorised as \"Tolerable\", about 40 per cent of hazards open and 30 per cent unclassified (\"43 of 105\", \"32\"), the ranking of fuel sources, and QinetiQ as \"fundamentally lax and compliant\". Where the analysis differs from the case account (SCP dated 1979, not the 1980s) it follows the Review and says so. Not checked: chapter-level details such as the Tornado ZA599 date, the leak rates at 5.62 and the phrase \"a significant causal factor\".",
+  "9": "Lists are used for most parallel content (the decisions in section 5, the earlier documents in section 3, the data in 6.3), but some is in running text only: the sequence of closed warnings in 4.3 (\"the 1988 Harrier coupling-leak fire ...; XV249's persistent leaks around 1999; XV245's split seal ...\"), the three levels of assurance in 4.6, and the organisational changes in 4.7. No table is used for the comparison of decisions by organisation."
+ },
+ "total": 14
+}
