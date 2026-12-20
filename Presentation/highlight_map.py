@@ -30,8 +30,8 @@ HIGHLIGHT = {
     8:  [-1, 0, 0, 0, 0, 0, 0, 0, 1],
     # 9 - four probe cards (0..3) + "make invisible visible" banner(4).
     9:  [-1, -1, 0, 1, 2, 3, -1, 4, -1, -1, -1],
-    # 10 - V(0) N(1) | tiers V1/V2/V3 (2,3,4) | independence(5) | grade-lock banner(6).
-    10: [-1, -1, -1, 0, 1, 2, 5, 5, 5, 6],
+    # 10 - V(0) U(1) | tiers V1/V2/V3 (2,3,4) | independence(5) | grade-lock banner(6).
+    10: [-1, -1, -1, 0, 1, 1, 1, 2, 5, 5, 5, 6],
     # 11 - three buckets (0,1,2) | tiering(3) | independence(4) | banner(5).
     11: [-1, -1, 0, 1, 2, 3, 3, 4, 5],
     # 12 - three outcome columns (0,1,2) + two banners (3,4).
@@ -41,7 +41,7 @@ HIGHLIGHT = {
     # 14 - the questions(0) | the three rules(1) | banner(2).
     14: [-1, 0, 0, 1, -1, 2],
     # 15 - grade-lock(0) | resilience(1) | banner(2).
-    15: [-1, 0, 0, 0, 1, 1, 2],
+    15: [-1, 0, 0, 0, 1, 1, 1, 2],
     # 17 - six brief-part cards (0..5) + banner(6).
     17: [-1, 0, 0, 1, 3, 6],
     # 18 - mechanism(0) | ladder(1) | banner(2).

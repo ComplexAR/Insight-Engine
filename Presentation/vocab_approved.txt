@@ -1,9 +1,11 @@
+able
 about
 above
 absent
 account
 accumulate
 across
+acting
 action
 actively
 actually
@@ -43,9 +45,11 @@ anthropic's
 anyone
 anything
 apart
+applied
 applies
 architected
 architecture
+areas
 aren't
 argument
 around
@@ -80,6 +84,7 @@ begin
 behalf
 behind
 being
+benefit
 benefits
 best
 better
@@ -143,6 +148,7 @@ checks
 choice
 chosen
 claim
+claim's
 claims
 clarifying
 class
@@ -176,6 +182,7 @@ confirmed
 confirming
 confounded
 conspicuously
+construct
 constructible
 contested
 context
@@ -192,6 +199,8 @@ counter
 counter-evidence
 counts
 couple
+cover
+covers
 cowork
 credible
 credits
@@ -259,6 +268,7 @@ drive
 drop
 each
 earn
+easier
 echoed
 edit
 effect
@@ -284,6 +294,7 @@ everything
 evidence
 exact
 exactly
+example
 except
 executes
 execution
@@ -319,6 +330,7 @@ finding
 findings
 finds
 finished
+fires
 first
 five
 fixed
@@ -335,6 +347,7 @@ forecast
 formal
 formally
 forward
+found
 four
 fourth
 fragile
@@ -368,13 +381,16 @@ graded
 grades
 grading
 grok
+guarantee
 guess
+guides
 half
 hand
 handed
 hands
 happens
 hard
+harder
 hardest
 harness
 have
@@ -389,11 +405,13 @@ hide
 hides
 hiding
 high-stakes
+higher
 highest-stakes
 hinge
 hold
 holds
 honest
+however
 hunts
 hypothesis
 i'll
@@ -406,10 +424,13 @@ inconvenience
 independence
 independent
 independently
+indication
+inherits
 insight
 instance
 instances
 instead
+instructed
 intelligence
 interactively
 interested
@@ -428,6 +449,7 @@ isolated
 it's
 itself
 jobs
+jointly
 judgement
 judging
 judgment
@@ -436,6 +458,7 @@ just
 keep
 keeps
 kept
+kind
 kinds
 know
 lab's
@@ -459,6 +482,7 @@ legitimacy
 less
 let's
 lets
+leverage
 lifts
 light
 like
@@ -498,6 +522,8 @@ matters
 mean
 meaning
 means
+meant
+measures
 mechanism
 merely
 metric
@@ -521,6 +547,7 @@ moves
 much
 must
 name
+named
 names
 naming
 narration
@@ -556,6 +583,7 @@ open
 openai
 openai-compatible
 opens
+operate
 opportunity
 opposing
 opposite
@@ -575,6 +603,7 @@ over-analysis
 overlooked
 owning
 package
+page
 panel
 paperwork
 parked
@@ -590,6 +619,7 @@ people
 per-class
 per-slide
 percent
+permanently
 personal-use
 pieces
 pipeline
@@ -609,12 +639,16 @@ pre-registered
 precisely
 precision
 premise
+presentation
+presenting
 pressure-tested
 primary
+primary-versus-secondary
 principle
 private
 privileged
 probe
+probed
 probes
 problem
 problems
@@ -693,6 +727,7 @@ reveals
 reverses
 reversible
 reversing
+rigorous
 rigour-and-defensibility
 rising
 risk
@@ -764,7 +799,9 @@ simply
 simulation
 single
 single-pass
+sink
 sits
+situations
 sized
 skip
 skippable
@@ -786,6 +823,7 @@ sources
 specifically
 specification
 spine
+split
 spot
 spot-audited
 spots
@@ -799,6 +837,7 @@ stands
 start
 starting
 stated
+statements
 states
 stating
 statistic
@@ -811,6 +850,7 @@ stop
 stops
 strength
 stress-tests
+strict
 strong
 stronger
 strongest
@@ -824,6 +864,7 @@ support
 suppose
 surface
 surfaces
+survivable
 survived
 survives
 suspicious
@@ -835,6 +876,7 @@ take
 telling
 tells
 terrain
+test
 tested
 testing
 than
@@ -865,6 +907,8 @@ tiered
 tiers
 time
 tipping
+tips
+together
 tool
 top-tier
 touches
@@ -905,13 +949,17 @@ unopposed
 unproven
 until
 untouched
+unverified
 upgrade
 upload
 use-monitor
 used
+usefulness
 usually
 value
 values
+varying
+verbatim
 verbose
 verdict
 verdicts
@@ -925,6 +973,7 @@ view
 visible
 vocabulary
 voice
+waiting
 walk
 walks
 walkthrough

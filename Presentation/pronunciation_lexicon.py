@@ -17,6 +17,8 @@ LEXICON = [
     (r"\bcowork\b",       "co-work"),
     (r"\bdecorrelated\b", "dee-correlated"),
     (r"\bDecorrelated\b", "Dee-correlated"),
+    (r"\bverbatim\b",     "verr-bay-tim"),
+    (r"\bVerbatim\b",     "Verr-bay-tim"),
 ]
 
 # One-way ratchet: lowercased tokens known to be mispronounced by the TTS. Guard
@@ -25,6 +27,6 @@ LEXICON = [
 # either already covered or it stops the render loudly -- it can never silently
 # revert to the mispronunciation. Add to this list whenever a new hard word is
 # found; never remove an entry while the word can still appear.
-HARD_TOKENS = ["cowork", "decorrelated"]
+HARD_TOKENS = ["cowork", "decorrelated", "verbatim"]
 
 # ::IE-RENDER-EOF::
